@@ -1,7 +1,5 @@
 The Neurodevelopment & Psychosis Section Bioinformatics & IT Core (BIT) aims to provide IT and data support for all section members.
 
-:toc:
-
 ## BIT Team Members
 The BIT team consists of the following members:
 * Ruben Gur: Faculty Lead
