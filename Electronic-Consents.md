@@ -1,0 +1,56 @@
+[[_TOC_]]
+
+## Designing Your Electronic Consent in REDCap
+
+If you are launching a new protocol and have you IRB approved consent documents, post in #electronic_consents that you need a new electronic consent.
+
+Attach the consent documents and include the approval and expiration dates in the post.
+
+### Activities and Options
+
+![Electronic-consent-activities](uploads/9266cbcdabf6f4e307bc393b35ecf7ae/Electronic-consent-activities.png)
+
+### Approval and Expiration Dates
+
+The date of approval and expiration are entered on the Admin instrument and will display on the consent header.
+
+When the dates change because of amendment or continuing review you will need to update the dates.
+
+If your consent does not need continuing review the expiration date is the end of the protocol.
+
+### Emailing the Completed Consent
+
+The REDCap eConsent framework gives the option of emailing the PDF of the completed consent to the subject.
+
+This is a protocol-level choice and based on whether it's allowed and/or required by your consent you can enable the emailing or not.
+
+By default and lab decision, this is disabled. If a subject requests a copy of their consent, the CRC will email them a copy.
+
+## Amending an Electronic Consent
+
+* Post in #electronic_consents that the consent will be amended when you submit the changes to the IRB
+* Post the document(s) with tracked changes in the thread
+* The existing consent REDCap project will be copied or have editing enabled
+* Changes are made to the new REDCap project
+* Post when IRB approves
+* Make sure approval and expiration dates are updated and correct
+* Changes are approved and tested
+* New REDCap project goes live and the old project will be archived (if applicable)
+
+## Synchronizing Electronic and Submitted Documents
+
+It's important to track changes in the consent document so those changes are reflected in the electronic consent.
+
+It's equally important that the only tracked changes in the consent document are content changes. Formatting edits should be done before tracking content changes.
+
+* Start with a clean version of the consent document
+* Make sure the consent document matches the electronic version
+* Make content changes with tracking
+
+## Integration with Oracle
+
+We are developing an integration Oracle for consent tracking. When that is deployed the consent projects will need to be updated. Projects with the approval date in the project name will need to be updated for Oracle integration. Consent projects without the approval date in the project name are ready for Oracle integration.
+
+## Administering Electronic Consents
+
+* Please follow steps outlined in the Virtual Research Reference Manual found on Saturn under Clinical Core SOPs.
