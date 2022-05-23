@@ -28,8 +28,6 @@ In the Duo Mobile or Microsoft Authenticator app, press the "+" sign in the uppe
 
 Scan the QR code in the Duo Mobile or Microsoft Authenticator app.
 
-![REDCap_2FA_duo_code](https://user-images.githubusercontent.com/51673125/169879789-9cf94da0-2351-4d84-b9b1-e0f607477ca7.jpg)
-
 <img width="350" alt="REDCap_2FA_duo_code" src="https://user-images.githubusercontent.com/51673125/169879789-9cf94da0-2351-4d84-b9b1-e0f607477ca7.jpg">
 
 Once loaded, the Duo Mobile or Microsoft Authenticator authenticator app will now generate your code upon request.
