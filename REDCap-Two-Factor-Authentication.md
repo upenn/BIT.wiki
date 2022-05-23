@@ -22,15 +22,15 @@ When logged into REDCap click "My Profile" in the upper-right corner.
 
 In the "Login-related options" section click "Set up authenticator two-step login" under the two password options (it names a different app, ignore and use Duo Mobile or Microsoft Authenticator).
 
-![REDCap_2FA_duo_add](https://user-images.githubusercontent.com/51673125/169879722-49256fe9-5bcf-49bf-a7aa-d973ca5ca0d4.jpg)
-
-<img width="300" alt="REDCap_2FA_duo_add" src="https://user-images.githubusercontent.com/51673125/169879722-49256fe9-5bcf-49bf-a7aa-d973ca5ca0d4.jpg">
+<img width="350" alt="REDCap_2FA_duo_add" src="https://user-images.githubusercontent.com/51673125/169879722-49256fe9-5bcf-49bf-a7aa-d973ca5ca0d4.jpg">
 
 In the Duo Mobile or Microsoft Authenticator app, press the "+" sign in the upper-right corner.
 
 Scan the QR code in the Duo Mobile or Microsoft Authenticator app.
 
 ![REDCap_2FA_duo_code](https://user-images.githubusercontent.com/51673125/169879789-9cf94da0-2351-4d84-b9b1-e0f607477ca7.jpg)
+
+<img width="350" alt="REDCap_2FA_duo_code" src="https://user-images.githubusercontent.com/51673125/169879789-9cf94da0-2351-4d84-b9b1-e0f607477ca7.jpg">
 
 Once loaded, the Duo Mobile or Microsoft Authenticator authenticator app will now generate your code upon request.
 
