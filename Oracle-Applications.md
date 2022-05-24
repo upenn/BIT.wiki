@@ -1,4 +1,4 @@
-C2 Look is an [[Oracle]] application.
+These are the available [[Oracle]] applications.
 
 ## C2 Look
 
