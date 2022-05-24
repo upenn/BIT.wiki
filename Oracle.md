@@ -70,17 +70,17 @@ Servers are backed up nightly using an industry-standard backup product (current
 
 ## Oracle Manual and Training
 
-* [C2 Look](Oracle C2 Look)
-* [Contact Entry](Oracle Contact Entry)
-* [Quick Screen](Oracle Quick Screen)
-* [Get BBLID](Oracle Get BBLID)
-* [Full Screen](Oracle Full Screen)
-* [Study Enroll](Oracle Study Enroll)
-* [Diagnosis](Oracle Diagnosis)
-* [Medication](Oracle Medication)
-* [Scales](Oracle Scales)
-* [RedCap SelfReport](Oracle RedCap SelfReport)
-* [RedCap Interview](Oracle RedCap Interview)
+* [[Oracle C2 Look]]
+* [[Oracle Contact Entry]]
+* [[Oracle Quick Screen]]
+* [[Oracle Get BBLID]]
+* [[Oracle Full Screen]]
+* [[Oracle Study Enroll]]
+* [[Oracle Diagnosis]]
+* [[Oracle Medication]]
+* [[Oracle Scales]]
+* [[Oracle RedCap SelfReport]]
+* [[Oracle RedCap Interview]]
 
 
 ## Oracle Updates/Changes
