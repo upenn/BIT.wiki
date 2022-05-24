@@ -12,8 +12,8 @@ You can also reference how any page on the wiki is written by clicking the edit 
 
 ### Linking
 
-* To create a link to a page on this wiki such as the [GITLab Wiki Guide](GITLab Wiki Guide):
-`[GITLab Wiki Guide](GITLab Wiki Guide)`
+* To create a link to a page on this wiki such as the [[Wiki Guide (GitLab)]]:
+`[[Wiki Guide (GitLab)]]`
 
 * To create a link to a page on this wiki with [a different title](GITLab Wiki Guide):
 `[a different title](GITLab Wiki Guide)`
