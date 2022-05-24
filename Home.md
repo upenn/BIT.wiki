@@ -69,9 +69,8 @@ Zoom is our fully-compliant video conferencing tool.
 
 ## Clinical Core
 
-[Clinical Core](Clinical Core)
+[[Clinical Core]]
 
 ## Recruitment Core
 
-[Recruitment Core](Recruitment Core)
-This is a test
+[[Recruitment Core]]
