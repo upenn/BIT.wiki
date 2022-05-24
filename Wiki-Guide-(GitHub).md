@@ -1,4 +1,4 @@
-(needs to be updated for GitLab)
+(needs to be updated for GitHub)
 
 ## Creating New Pages
 
@@ -6,17 +6,17 @@ Every new page created should be linked from an existing page. This ensures new 
 
 ## Markdown
 
-GITLab Wiki uses Markdown. Common examples are on this page and [the overall Markdown markup guide is here](https://docs.gitlab.com/ee/user/markdown.html).
+GitHub Wiki uses Markdown. Common examples are on this page and [the overall GitHub Markdown guide is here](https://docs.gitlab.com/ee/user/markdown.html).
 
 You can also reference how any page on the wiki is written by clicking the edit page pencil icon in the top right.
 
 ### Linking
 
 * To create a link to a page on this wiki such as the [[Wiki Guide (GitLab)]]:
-`[[Wiki Guide (GitLab)]]`
+`[[Wiki Guide (GitHub)]]`
 
-* To create a link to a page on this wiki with [a different title](GITLab Wiki Guide):
-`[a different title](GITLab Wiki Guide)`
+* To create a link to a page on this wiki with [a different title](GitLab Wiki Guide):
+`[a different title](GitHub Wiki Guide)`
 
 * To create a link to [a page on the web](https://docs.gitlab.com/ee/user/markdown.html):
 `[a page on the web](https://docs.gitlab.com/ee/user/markdown.html)`
