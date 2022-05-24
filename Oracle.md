@@ -74,19 +74,6 @@ Servers are backed up nightly using an industry-standard backup product (current
 
 ## Oracle Manual and Training
 
-* [[Oracle C2 Look]]
-* [[Oracle Contact Entry]]
-* [[Oracle Quick Screen]]
-* [[Oracle Get BBLID]]
-* [[Oracle Full Screen]]
-* [[Oracle Study Enroll]]
-* [[Oracle Diagnosis]]
-* [[Oracle Medication]]
-* [[Oracle Scales]]
-* [[Oracle RedCap SelfReport]]
-* [[Oracle RedCap Interview]]
-
-
 ## Oracle Updates/Changes
 
 * May 2021
