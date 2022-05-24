@@ -18,7 +18,7 @@ You can also reference how any page on the wiki is written by clicking the edit 
 * To create a link to a page on this wiki with [[a different title|Wiki Guide (GitHub)]]:
 `[[a different title|(Wiki Guide (GitHub)]]`
 
-    * That middle character is a pipe (above the backslash on your keyboard): `|’
+    * That middle character is a pipe (above the backslash on your keyboard): `|`
 
 * To create a link to [a page on the web](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis):
 `[a page on the web](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)`
