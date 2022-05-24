@@ -1,0 +1,39 @@
+(needs to be updated for GitLab)
+
+## Creating New Pages
+
+Every new page created should be linked from an existing page. This ensures new pages are part of the organizational structure for better discovery and no pages are orphaned.
+
+## Markdown
+
+GITLab Wiki uses Markdown. Common examples are on this page and [the overall Markdown markup guide is here](https://docs.gitlab.com/ee/user/markdown.html).
+
+You can also reference how any page on the wiki is written by clicking the edit page pencil icon in the top right.
+
+### Linking
+
+* To create a link to a page on this wiki such as the [GITLab Wiki Guide](GITLab Wiki Guide):
+`[GITLab Wiki Guide](GITLab Wiki Guide)`
+
+* To create a link to a page on this wiki with [a different title](GITLab Wiki Guide):
+`[a different title](GITLab Wiki Guide)`
+
+* To create a link to [a page on the web](https://docs.gitlab.com/ee/user/markdown.html):
+`[a page on the web](https://docs.gitlab.com/ee/user/markdown.html)`
+
+### Page Styles
+
+* To make text **bold**:
+`**your text**`
+
+* To _italicize_ text:
+`_your text_`
+
+### Page Features
+
+* To create a table of contents for the page:
+`[[_TOC_]]`
+
+* To insert an image click "Attach a file" and it will upload and link your image:
+![attach-a-file](uploads/643eb6f1db57a8a74e167bc4f9b592d1/attach-a-file.png)
+`![attach-a-file](uploads/attach-a-file.png)`
