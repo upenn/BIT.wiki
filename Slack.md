@@ -23,7 +23,7 @@ The iOS and Android apps are available on their respective app stores.
 
 ## Using Slack
 
-We have [a guide to using Slack here](Using Slack).
+We have a [[Slack Guide]] for help using Slack.
 
 ## Channels
 
