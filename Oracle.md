@@ -14,7 +14,11 @@ Oracle is our clinical database. Oracle is hosted on PMACS, supports our Clinica
         * On campus/off campus: Connect to the PMACS VPN/Pulse Secure (http://remote.pmacs.upenn.edu)
 
 * Lan's iMac
-    This is the development server which is also Lan Gao's working station.
+    * This is the development server which is also Lan Gao's working station.
+
+## Oracle Applications
+
+List of the [[Oracle Applications]].
 
 ## Server Architecture
 There are four servers: bbldm-dev-web,bbldm-dev-db, bbldm-prd-web, and bbldm-prd-db.
