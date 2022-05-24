@@ -6,7 +6,7 @@ Every new page created should be linked from an existing page. This ensures new 
 
 ## Markdown
 
-GitHub Wiki uses Markdown. Common examples are on this page and [the overall GitHub Markdown guide is here](https://docs.gitlab.com/ee/user/markdown.html).
+GitHub Wiki uses Markdown. Common examples are on this page and [the overall GitHub Markdown guide is here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
 You can also reference how any page on the wiki is written by clicking the edit page pencil icon in the top right.
 
@@ -18,8 +18,8 @@ You can also reference how any page on the wiki is written by clicking the edit 
 * To create a link to a page on this wiki with [a different title](GitLab Wiki Guide):
 `[a different title](GitHub Wiki Guide)`
 
-* To create a link to [a page on the web](https://docs.gitlab.com/ee/user/markdown.html):
-`[a page on the web](https://docs.gitlab.com/ee/user/markdown.html)`
+* To create a link to [a page on the web](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis):
+`[a page on the web](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)`
 
 ### Page Styles
 
