@@ -14,7 +14,7 @@ The BIT team consists of the following members:
 
 ## BIT Onboarding
 
-The [BIT Onboarding process is here|BIT Onboarding].
+The [[BIT Onboarding process is here|BIT Onboarding]].
 
 ## BIT Managed Systems
 
