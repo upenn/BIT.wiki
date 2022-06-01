@@ -1,4 +1,4 @@
-The BIT onboarding process takes 2-3 weeks where based on the role, new personnel is familiarized with the team, existing BBL/Penn systems, access to these systems including VPN and a basic overview of each system
+The BIT onboarding process takes 2-3 weeks where, based on the role, new personnel are familiarized with the BIT team, given an overview of lab/Penn systems, and granted access to these systems (including VPN).
 
 ## First 2-3 Weeks
 
