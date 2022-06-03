@@ -48,11 +48,11 @@ Instructions for accessing our printers in Gates and Richards.
 
 axis is our REDCap server, for more information see [REDCap](REDCap).
 
-### [[bblrepo1]]
+### bblrepo1
 
 bblrepo1 is our data repository server.
 
-### [[Saturn]]
+### Saturn
 
 Saturn is our file server.
 
