@@ -47,7 +47,9 @@ It's equally important that the only tracked changes in the consent document are
 
 ## Integration with Oracle
 
-We are developing an integration Oracle for consent tracking. When that is deployed the consent projects will need to be updated. Projects with the approval date in the project name will need to be updated for Oracle integration. Consent projects without the approval date in the project name are ready for Oracle integration.
+We are developing an integration Oracle for consent tracking. When that is deployed the consent projects will need to be updated.
+* Projects with the approval date in the project name will need to be updated for Oracle integration.
+* Consent projects without the approval date in the project name are ready for Oracle integration.
 
 ## Administering Electronic Consents
 
