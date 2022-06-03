@@ -23,3 +23,12 @@ https://upenn.box.com/shared/static/7e4l6oy1j01wltw1k52a4ydxnl1n1nel.xlsx
 ### SPSS
 
 ## Zoom
+
+### Installing Zoom
+
+Zoom can be downloaded and installed from the [vendor](https://zoom.us/download).
+
+### Zoom Requirements
+* Laptop/desktop/tablet with microphone and webcam
+* Zoom application (https://pennmedicine.zoom.us/download)
+* Internet connection
