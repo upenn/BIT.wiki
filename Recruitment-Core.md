@@ -1,6 +1,6 @@
-## Recruiter Onboarding and Continuing Education
-* [[Recruiter Onboarding Training]]
-* [[Continuing Recruiter Education]]
+## Recruiter Onboarding
+
+## Recruiter Onboarding
 
 ## Recruitment Assessor SOPs
 * Recruitment Assessor Scheduling SOP v. 3/11/2021
