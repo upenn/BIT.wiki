@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## Designing Your Electronic Consent in REDCap
 
 If you are launching a new protocol and have you IRB approved consent documents, post in #electronic_consents that you need a new electronic consent.
