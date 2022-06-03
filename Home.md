@@ -56,15 +56,15 @@ bblrepo1 is our data repository server.
 
 Saturn is our file server.
 
-## Software
+## [[Software]]
 
-* [[Analysis Software]]
+* Analysis Software
 Instructions for accessing/ordering analysis software.
 
-* [[AppointmentPlus]]
+* AppointmentPlus
 Scheduling platform used for clinical scheduling of participants.
 
-* [[Zoom]]
+* Zoom
 Zoom is our fully-compliant video conferencing tool.
 
 ## Clinical Core
