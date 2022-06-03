@@ -42,7 +42,7 @@ Tableau is our data visualization software.
 
 Instructions for accessing our printers in Gates and Richards.
 
-## Servers
+## [[Servers]]
 
 ### axis
 
