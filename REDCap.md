@@ -43,7 +43,7 @@ The prescreen surveys (design and access) are managed by BIT.
 
 Select BIT managed projects have email Alerts & Notifications enabled.
 
-[[REDCap Alerts & Notifications]]
+[[REDCap Alerts and Notifications]]
 
 ## Missing Data Codes
 
