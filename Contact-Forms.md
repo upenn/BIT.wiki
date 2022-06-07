@@ -2,7 +2,9 @@
 
 The contact forms are hosted on redcap.med.upenn.edu which is managed by PMACS.
 
-You will need a PMACS account and REDCap access before requesting a form. If you do not have those accounts request in #it_issues.
+You will need a PMACS account and REDCap access before requesting a form.
+
+If you do not have those accounts request in #it_issues.
 
 ## Requesting a Contact Form
 
