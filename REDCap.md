@@ -58,6 +58,8 @@ Select projects have project-wide missing data codes enabled. These codes can be
 
 ## Reports and Exports
 
+<img width="600" alt="redcap-reports" src="https://user-images.githubusercontent.com/51673125/172438277-4c7def09-a7ac-4e14-8901-a0e70b3fa233.png">
+
 Data can be exported from either by any coordinator or PI using the Data Exports, Reports, and Stats application.
 
 REDCap provides [a training video about Data Exports, Reports, and Stats](https://redcap.vanderbilt.edu/consortium/videoplayer.php?video=exports_reports01.mp4&title=How%20to%20use%20Data%20Exports,%20Reports,%20and%20Stats&referer=axis.med.upenn.edu).
