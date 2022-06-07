@@ -1,3 +1,5 @@
+The contact forms (design and access) are managed by BIT.
+
 ## Before Requesting a Contact Form
 
 The contact forms are hosted on redcap.med.upenn.edu which is managed by PMACS.
