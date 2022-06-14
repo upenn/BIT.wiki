@@ -2,6 +2,8 @@ The following BIT-managed [[REDCap]] projects have alerts and notifications set.
 
 The primary person on the project is responsbile for designating and updating who receives the notifications.
 
+To request a change, post in your study channel on Slack with a link to the project and the person who will be receiving the notifications. Before requesting, verify the person has an account on redcap.med.
+
 Only projects on redcap.med.upenn.edu may use notifications.
 
 ## Prescreen Surveys
