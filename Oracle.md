@@ -13,8 +13,8 @@ Oracle is our clinical database. Oracle is hosted on PMACS, supports our Clinica
     * This server also requires specific PMACS network
         * On campus/off campus: Connect to the PMACS VPN/Pulse Secure (http://remote.pmacs.upenn.edu)
 
-* Lan's iMac
-    * This is the development server which is also Lan Gao's working station.
+* Development Server
+    * Lan's laptop- macbook pro is the development server.
 
 ## Oracle Applications
 
@@ -59,18 +59,8 @@ Backup for Bbldm-prd-db
 Servers are backed up nightly using an industry-standard backup product (currently Commvault). The backup servers and storage are in the Pennovations datacenter on campus, offsite from all the production servers. Nightly backups are kept for at least two weeks, and longer if resources allow. Monthly backups are kept for a year, and yearly backups are kept for 5 years. Other retention policies are also in place for departments that request them.
 
 ## Contact Persons
-
-* bbldm-prd-web
-    * Primary User Contact : Lan Gao [mailto:gaol@pennmedicine.upenn.edu gaol@pennmedicine.upenn.edu]
-    * Primary Administrator : Chayan Hait [mailto:chayanendu.hait@pennmedicine.upenn.edu chayanendu.hait@pennmedicine.upenn.edu] 
-    * Backup Administrator: Kosha Ruparel [mailto:kruparel@pennmedicine.upenn.edu kruparel@pennmedicine.upenn.edu
-
-* bbldm-prd-db
-    * Main Schema - Scott Troyan [mailto:troyan@pennmedicine.upenn.edu troyan@pennmedicine.upenn.edu]
-
-* bbldm-dev
-    * Primary Administrator : Chayan Hait [mailto:chayanendu.hait@pennmedicine.upenn.edu chayanendu.hait@pennmedicine.upenn.edu]
-    * Backup Administrator: Celestin Kamta [mailto:celestin.kamta@pennmedicine.upenn.edu celestin.kamta@pennmedicine.upenn.edu]
+* Primary Administrator : Lan Gao [mailto:gaol@pennmedicine.upenn.edu gaol@pennmedicine.upenn.edu]
+* Backup Administrator: Kosha Ruparel [mailto:kruparel@pennmedicine.upenn.edu kruparel@pennmedicine.upenn.edu
 
 ## Oracle Manual and Training
 
