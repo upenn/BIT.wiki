@@ -19,8 +19,27 @@ Oracle is our clinical database. Oracle is hosted on PMACS, supports our Clinica
     * Lan's laptop- macbook pro is the development server.
 
 ## Oracle Applications
+* C2 Look
 
-List of the [[Oracle Applications]].
+* Contact Entry
+
+* Diagnosis
+
+* Get BBLID
+
+* Full Screen
+
+* Medication
+
+* Quick Screen
+
+* RedCap Interview
+
+* RedCap SelfReport
+
+* Scales
+
+* Study Enroll
 
 ## Server Architecture
 There are four servers: bbldm-dev-web,bbldm-dev-db, bbldm-prd-web, and bbldm-prd-db.
