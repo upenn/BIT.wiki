@@ -50,7 +50,7 @@ axis is our REDCap server, for more information see [REDCap](REDCap).
 
 ### bblrepo1
 
-bblrepo1 is our data repository server.
+bblrepo1 is our data repository server. [Information on how to access is here.](https://github.com/upenn/BIT/wiki/Servers#bblrepo1)
 
 ### Saturn
 
