@@ -32,6 +32,7 @@ By default and lab decision, this is disabled. If a subject requests a copy of t
 * Changes are made to the new REDCap project
 * Post when IRB approves
 * Make sure approval and expiration dates are updated and correct
+    * For projects WITHOUT the approval date in the title leave the existing approval date(s), add the new one, and update the default value
 * Changes are approved and tested
 * New REDCap project goes live and the old project will be archived (if applicable)
 
