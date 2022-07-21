@@ -38,6 +38,10 @@ Slack is our messaging platform.
 
 Tableau is our data visualization software.
 
+### [[Zendesk]]
+
+Zendesk is our ticketing software.
+
 ## [[Printers]]
 
 Instructions for accessing our printers in Gates and Richards.
