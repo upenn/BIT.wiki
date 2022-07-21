@@ -6,7 +6,9 @@ Attach the consent documents and include the approval and expiration dates in th
 
 ### Activities and Options
 
-![Electronic-consent-activities](uploads/9266cbcdabf6f4e307bc393b35ecf7ae/Electronic-consent-activities.png)
+The Activities instrument tracks and controls which procedures were consented.
+
+They are standardized across the lab and integrated with Oracle. Changes to the Activities and Options instruments must be requested in the channel.
 
 ### Approval and Expiration Dates
 
