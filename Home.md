@@ -12,6 +12,10 @@ The BIT team consists of the following members:
 * Lauren White: Neurodevelopment Data Liaison
 * Andrew Zitelli: System Admin
 
+## Where To Get Help
+
+[Our page for frequently asked questions and most requested information.](https://github.com/upenn/BIT/wiki/Where-To-Get-Help)
+
 ## BIT Onboarding
 
 The [[BIT Onboarding process is here|BIT Onboarding]].
