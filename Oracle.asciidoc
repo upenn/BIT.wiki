@@ -123,3 +123,6 @@ Servers are backed up nightly using an industry-standard backup product (current
 * Mar 1 2022
     * deployed online screen
     * fixed adaptive link for battery_cat
+* Jul 27 2022
+    * deployed fullscreen changes
+    * contact changes
