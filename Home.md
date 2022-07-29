@@ -68,15 +68,15 @@ Saturn is our file server.
 
 * Analysis Software
 
-Instructions for accessing/ordering analysis software.
+    Instructions for accessing/ordering analysis software.
 
 * AppointmentPlus
 
-Scheduling platform used for clinical scheduling of participants.
+    Scheduling platform used for clinical scheduling of participants.
 
 * Zoom
 
-Zoom is our fully-compliant video conferencing tool.
+    Zoom is our fully-compliant video conferencing tool.
 
 ## Clinical Core
 
