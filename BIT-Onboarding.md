@@ -80,6 +80,6 @@ In your onboarding channel we will coordinate account creation and systems acces
 
 ### REDCap Access
 
-If you require access to our REDCap server on axis the person training you will request your account.
+Access to our REDCap server (axis) requires training on the specific projects you will be using. The person training you can request your account at the time of training.
 
 Before the account can be created you must complete the [REDCap: Best Practices for Maintaining HIPAA Compliance and Protecting Personal Health Information (PHI)](https://performancemanager4.successfactors.com/saml2/Login?company=71508P&RelayState=/sf/learning?destUrl=https%253a%252f%252fupenn%252eplateau%252ecom%252flearning%252fuser%252fdeeplink%255fredirect%252ejsp%253flinkId%253dONLINE%255fCONTENT%255fSTRUCTURE%2526componentID%253dUP%252e40009%252eITEM%252eREDCAPPHI%2526componentTypeID%253dDOC%2526revisionDate%253d1643722320000%2526fromSF%253dY&company=71508P&_s.crb=wDEu2aCJIIn3VVLPAIkwUpHhv1bLUVLQQxxeE5pybz8%253d) on KnowledgeLink and your trainer must submit the certificate to the onboarding channel. See here for details: [REDCap -> REDCap Accounts](https://github.com/upenn/BIT/wiki/REDCap#redcap-accounts)
