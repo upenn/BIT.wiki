@@ -126,3 +126,5 @@ Servers are backed up nightly using an industry-standard backup product (current
 * Jul 27 2022
     * deployed fullscreen changes
     * contact changes
+* Aug 4 2022
+    * deployed new medication collect db
