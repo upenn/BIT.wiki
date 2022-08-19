@@ -50,10 +50,10 @@ Select BIT managed projects have email Alerts & Notifications enabled.
 Select projects have project-wide missing data codes enabled. These codes can be used on all fields (unless a field is specifically marked with the @nomissing action tag).
 
 ```
-* UNK, Unknown
-* NA, Not applicable
-* M, Missing
-* UR, Unable to rate
+UNK, Unknown
+NA, Not applicable
+M, Missing
+UR, Unable to rate
 ```
 
 For self-reports scales and self-reported responses the additional standard codes are used:
