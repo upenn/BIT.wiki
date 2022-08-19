@@ -56,6 +56,13 @@ Select projects have project-wide missing data codes enabled. These codes can be
 * UR, Unable to rate
 ```
 
+For self-reports scales and self-reported responses the additional standard codes are used:
+
+```
+UNK, I don't know
+PNS, I prefer not to say
+```
+
 ## Reports and Exports
 
 <img width="600" alt="redcap-reports" src="https://user-images.githubusercontent.com/51673125/172438277-4c7def09-a7ac-4e14-8901-a0e70b3fa233.png">
