@@ -47,7 +47,7 @@ Select BIT managed projects have email Alerts & Notifications enabled.
 
 ## Standard and Missing Data Codes
 
-For clinical scales (assessments and self-reports these standard codes are used:
+For clinical scales (assessments and self-reports) standard codes are used:
 
 ```
 UNK, I don't know
