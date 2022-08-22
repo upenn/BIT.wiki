@@ -45,22 +45,26 @@ Select BIT managed projects have email Alerts & Notifications enabled.
 
 [[REDCap Alerts and Notifications]]
 
-## Missing Data Codes
+## Standard and Missing Data Codes
 
-Select projects have project-wide missing data codes enabled. These codes can be used on all fields (unless a field is specifically marked with the @nomissing action tag).
+For clinical scales (assessments and self-reports these standard codes are used:
+
+```
+UNK, I don't know
+PNS, I prefer not to say
+NA, Not applicable
+oth, Other
+```
+
+### Missing Data Codes
+
+Select projects have project-wide missing data codes enabled. These codes can be used on all fields on a data entry form (unless a field is specifically marked with the @nomissing action tag).
 
 ```
 UNK, Unknown
 NA, Not applicable
 M, Missing
 UR, Unable to rate
-```
-
-For self-reports scales and self-reported responses the additional standard codes are used:
-
-```
-UNK, I don't know
-PNS, I prefer not to say
 ```
 
 ## Reports and Exports
