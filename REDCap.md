@@ -11,7 +11,7 @@ The Common Self-report Scales project contains the Oracle integrated self-report
 
 A complete list of available self-report scales can viewed on Oracle.
 
-The Common Interview contains the CAPA, GOASSESS, and other assessed instruments
+The Common Interview contains the CAPA, GOASSESS, and other assessed instruments.
 
 Active collection projects:
 * Common Interview Scales
