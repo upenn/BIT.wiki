@@ -1,26 +1,22 @@
 ## Your Computer
 
-* For technical issues, (submit a ticket to #####)
+* For technical issues, post in the #it_issues channel
 
 ## BIT Managed Systems
 
 ### CNB
 
-* For general questions refer to the -WebCNP wiki-
-
-* For technical issues, (submit a ticket to #####)
+* For general questions refer to the WebCNP wiki
 
 ### Oracle
 
 * For general questions refer to the [Oracle page](Oracle)
 
-* For technical issues, (submit a ticket to #####)
+* For technical issues, post in the #oracle_issues channel
 
 ### Printers
 
 * Instructions for [accessing and installing our printers are here](Printers)
-
-* For other issues, (submit a ticket to #####)
 
 ### REDCap (axis.med.upenn.edu)
 
@@ -28,7 +24,15 @@
 
 * To reset your password use the "Forgot your password?" link on the login page
 
-* For technical issues (trouble accessing the server etc) (submit a ticket to #####)
+* For technical issues such as trouble accessing the server post in the #it_issues channel
+
+### redcap.med.upenn.edu
+
+* redcap.med.upenn.edu is accessed using your PMACS username & password
+
+* To request a redcap.med.upenn.edu account (whatever these instructions are)
+
+* For account and non-account related issues follow the instructions on  [redcap.med.upenn.edu](https://redcap.med.upenn.edu)
 
 ### Slack
 
@@ -59,14 +63,6 @@
 ### GITLab (gitlab.med.upenn.edu)
 
 ### PMACS VPN (Pulse)
-
-### redcap.med.upenn.edu
-
-* redcap.med.upenn.edu is accessed using your PMACS username & password
-
-* To request a redcap.med.upenn.edu account (whatever these instructions are)
-
-* For account and non-account related issues follow the instructions on  [redcap.med.upenn.edu](https://redcap.med.upenn.edu)
 
 ## CHOP Managed Systems
 
