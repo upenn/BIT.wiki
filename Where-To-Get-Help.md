@@ -56,6 +56,10 @@
 
 * Help with your PennKey account (including password reset) can be found at [https://pennkeysupport.upenn.edu](https://pennkeysupport.upenn.edu/help)
 
+### GitHub
+
+* GitHub requires both your PennKey and a GitHub account to access. You can [reset your GitHub password here](https://github.com/password_reset)
+
 ### Workday
 
 * Workday is Penn's Human Resources platform and can be accessed at [workday.upenn.edu](https://www.workday.upenn.edu)
