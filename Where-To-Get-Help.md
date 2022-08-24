@@ -58,6 +58,8 @@
 
 ### Workday
 
+* Workday is Penn's Human Resources platform and can be accessed at [workday.upenn.edu](https://www.workday.upenn.edu)
+
 ## PMACS Managed Systems
 
 [PMACS Service Desk (KACE)](https://helpdesk.pmacs.upenn.edu/userui/welcome.php)
