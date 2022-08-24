@@ -64,15 +64,13 @@
 
 ### PMACS Account & Password Reset
 
-### GITLab (gitlab.med.upenn.edu)
+Reset your PMACS password at [PMACS Self Service Reset](https://reset.pmacs.upenn.edu/showLogin.cc)
 
 ### PMACS VPN (Pulse)
 
 ## CHOP Managed Systems
 
 ### CHOP Account & Password Reset
-
-
 
 ## Password Reset
 
