@@ -30,11 +30,15 @@
 
 * redcap.med.upenn.edu is accessed using your PMACS username & password
 
-* To request a redcap.med.upenn.edu account (whatever these instructions are)
+* To request a redcap.med.upenn.edu account follow the instructions on their homepage
 
-* For account and non-account related issues follow the instructions on  [redcap.med.upenn.edu](https://redcap.med.upenn.edu)
+* For account and non-account related issues follow the instructions on [redcap.med.upenn.edu](https://redcap.med.upenn.edu)
 
 ### Slack
+
+* Access to our Slack workspace and other details are on [our Slack page](Slack)
+
+* To reset your Slack password go to [https://pennbbl.slack.com/forgot](https://pennbbl.slack.com/forgot)
 
 ## Penn Medicine Managed Systems
 
