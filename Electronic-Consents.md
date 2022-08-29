@@ -1,6 +1,6 @@
 ## Designing Your Electronic Consent in REDCap
 
-If you are launching a new protocol and have the IRB approved consent documents, post in #electronic_consents that you need a new electronic consent.
+If you are launching a new protocol and have the IRB approved consent documents, post in #electronic-consents that you need a new electronic consent.
 
 Attach the consent documents and include the approval and expiration dates in the post.
 
@@ -28,7 +28,7 @@ By default and lab decision, this is disabled. If a subject requests a copy of t
 
 ## Amending an Electronic Consent
 
-* Post in #electronic_consents that the consent will be amended when you submit the changes to the IRB
+* Post in #electronic-consents that the consent will be amended when you submit the changes to the IRB
 * Post the document(s) with tracked changes in the thread
 * The existing consent REDCap project will be copied or have editing enabled
 * Changes are made to the new REDCap project
