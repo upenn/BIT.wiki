@@ -58,12 +58,12 @@ To scan to Secure Share from the 10 Gates Ricoh MP 4055 Copier:
 3. Click "Specify destination(s).
 
 * To send one time only:
-** choose "Enter using keyboard"
-** key in `yourpennkey@secureshare` and scan your documents
-** check e-mail for a link to the scanned file on Secure Share
+- choose "Enter using keyboard"
+- key in `yourpennkey@secureshare` and scan your documents
+- check e-mail for a link to the scanned file on Secure Share
 
 * To store your address as a shortcut for future use:
-** choose "Program New Destination"
-** enter `yourpennkey@secureshare` under the "Email" tab
-** name your shortcut under the "Names" tab
-** press "OK"
+- choose "Program New Destination"
+- enter `yourpennkey@secureshare` under the "Email" tab
+- name your shortcut under the "Names" tab
+- press "OK"
