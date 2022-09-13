@@ -18,6 +18,7 @@ Ricoh Scanner Printer in Copy Room (Ricoh MP 4055)
 
 HP LaserJet in Kitchen (HP LaserJet 4700)
 * Address: 170.212.109.32
+* Protocol: LPD
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [HP](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-4700-printer-series/473039)
 
