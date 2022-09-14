@@ -24,4 +24,15 @@ There are two ways to login:
 
 ## Saturn
 
-Saturn is our file server.
+Saturn is secure file sharing server that hosts PHI and nonPHI data related to studies and personnel.
+
+### Services Provided
+
+Saturn supports AFP, SMB and NFS general file sharing for the BBL.
+
+### How to Access
+
+You must be on Penn Medicine WiFi or Ethernet network (from campus) or signed in to Big-IP/F5 or PulseSecure VPN (remote) to access.
+
+#### Mac Computer
+
