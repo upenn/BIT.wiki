@@ -78,19 +78,12 @@ Servers are backed up nightly using an industry-standard backup product (current
 
 ## Oracle Updates/Changes
 
-{| class="wikitable"
-!colspan="6"|Oracle Updates
-|-
-|rowspan="2"|Date
-|Application
-|Fields
-|Updates
-|-
-|rowspan="3"|05/01/2021
-|Fullscreen
-|Short MRI Form
-|Female specific questions added (related to pregnancy and IUD)
-|}
+| Date        | Application  | Fields  | Updates  |
+| ------------- |:-------------:| -----:|----------------------------:|
+| 05/01/2021     | Fullscreen | Short MRI Form|Female specific questions added (related to pregnancy and IUD)
+| 05/01/2021       | Redcap Clinical Interview      | Assessment_Method,protocol_assessment  |Added Assessment_Method and Dropdown, Changed varname to protocol_assessment to battery_assessment, Fixed the collateral bug 
+| 05/01/2021       |      | Gender Identity   |Gender identity Updated with following drop down options: Female, Male, Transgender woman/trans woman/male-to-female (MTF), Transgender man/trans man/female-to-male (FTM), Non-binary/Genderqueer/gender nonconforming neither exclusively male nor female, Other gender category, Decline to answer
+
 * May 2021
     * Updated FullScreen Short MRI to include Female specific questions related to pregnancy and IUD
     * Redcap Clinical Interview: Added Assessment_Method and Dropdown, Changed varname to protocol_assessment to battery_assessment, Fixed the collateral bug 
