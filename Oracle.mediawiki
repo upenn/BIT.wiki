@@ -78,6 +78,19 @@ Servers are backed up nightly using an industry-standard backup product (current
 
 ## Oracle Updates/Changes
 
+{| class="wikitable"
+!colspan="6"|Oracle Updates
+|-
+|rowspan="2"|Date
+|Application
+|Fields
+|Updates
+|-
+|rowspan="3"|05/01/2021
+|Fullscreen
+|Short MRI Form
+|Female specific questions added (related to pregnancy and IUD)
+|}
 * May 2021
     * Updated FullScreen Short MRI to include Female specific questions related to pregnancy and IUD
     * Redcap Clinical Interview: Added Assessment_Method and Dropdown, Changed varname to protocol_assessment to battery_assessment, Fixed the collateral bug 
