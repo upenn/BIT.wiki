@@ -1,4 +1,3 @@
-# Tableau
 
 Tableau is our data visualization server.
 
