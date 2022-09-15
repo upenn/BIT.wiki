@@ -21,4 +21,4 @@ The Explorer option provides authoring and data exploration capabilities for use
 **Viewer**
 Tableau Viewers can view and interact with published visualizations and dashboards. These users can be given permission to access published content and interact with guided drill paths and filters. They can also subscribe to dashboards to get periodic updates and receive data-driven alerts.
 
-NOTE: Currently, most users are expected to have an explorer license.
+NOTE: _Currently, most users are expected to have an explorer license._
