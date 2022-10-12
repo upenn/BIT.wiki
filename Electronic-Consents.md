@@ -31,7 +31,7 @@ By default and lab decision, this is disabled. If a subject requests a copy of t
 * Post in #electronic-consents that the consent will be amended when you submit the changes to the IRB
 * Post the document(s) with tracked changes in the thread
 * The existing consent REDCap project will be copied or have editing enabled
-* Changes are made to the new REDCap project
+* Changes are made to the REDCap project
 * Post when IRB approves
 * Make sure approval and expiration dates are updated and correct
     * For projects WITHOUT the approval date in the title leave the existing approval date(s), add the new one, and update the default value
