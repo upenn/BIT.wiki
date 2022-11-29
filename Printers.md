@@ -22,6 +22,11 @@ HP LaserJet in Kitchen (HP LaserJet 4700)
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [HP](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-4700-printer-series/473039)
 
+Brother Color Printer in Kitchen (Brother HL-L8260CDW series)
+* Address 10.179.219.110
+* Options: Duplex Printing Unit (yes)
+* May need to download the driver from [Brother](https://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=hll8260cdw_us_eu_as)
+
 ## Richards Printers
 
 ### Richards Pod A
