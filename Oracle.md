@@ -109,3 +109,8 @@ Servers are backed up nightly using an industry-standard backup product (current
 | 7/27/2022       | contact      | more changes | contact changes, local address etc
 | 8/4/2022     | medicine | new app V1| deployed medicine new app 
 | 9/14/2022     | medicine | new app V2| deployed medicine new app 
+
+## Changes to BBLIDs
+
+|OLD BBLID       | NEW BBLID  | DATE OF CHANGE  | Notes  |
+| ------------- |:-------------:| -----:|----------------------------:|
