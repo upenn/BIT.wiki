@@ -37,3 +37,9 @@ If you do not see the code, press the "v" to display.
 You do not need to be connected to any network for the code once it is loaded in the app.
 
 The code is time-limited and resets every 30 seconds.
+
+If you used iCloud Keychain on your Mac you can use that to generate the code.
+
+![REDCap_2FA_iCloud_keychain_add](https://user-images.githubusercontent.com/51673125/212350494-1cfe6dfa-87d4-48ef-ab98-65f83f9c1c5b.png)
+
+On the "Set up authenticator two-step login" screen right-click on the QR code and select "Set Up Verification Code".
