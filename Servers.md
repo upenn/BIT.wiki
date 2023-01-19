@@ -24,7 +24,7 @@ There are two ways to login:
 
 ## Saturn
 
-Saturn is secure file sharing server that hosts PHI and nonPHI data related to studies and personnel.
+Saturn is secure file sharing server that hosts PHI and non-PHI data related to studies and personnel.
 
 ### Services Provided
 
