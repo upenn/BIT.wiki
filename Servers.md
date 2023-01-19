@@ -28,7 +28,7 @@ Saturn is secure file sharing server that hosts PHI and nonPHI data related to s
 
 ### Services Provided
 
-Saturn supports AFP, SMB and NFS general file sharing for the BBL.
+Saturn supports AFP, SMB, and NFS general file sharing for the Neuropsychiatry Section.
 
 ### How to Access
 
