@@ -82,6 +82,8 @@ Reset your PMACS password at [PMACS Self Service Reset](https://reset.pmacs.upen
 
 ### PennKey
 
+[Self-Service Password Reset](https://accounts.pennkey.upenn.edu/pwm/public/forgottenpassword)
+
 ### Penn Medicine
 
 ### PMACS
