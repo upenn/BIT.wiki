@@ -86,6 +86,10 @@ Reset your PMACS password at [PMACS Self Service Reset](https://reset.pmacs.upen
 
 ### Penn Medicine
 
+[Penn Medicine Password Reset](https://reset.uphs.upenn.edu/)
+
+If you are unable to reset your password using the online password reset call the UPHS Help Desk: 215-662-7474
+
 ### PMACS
 
 [PMACS Self Service Reset](https://reset.pmacs.upenn.edu/showLogin.cc)
