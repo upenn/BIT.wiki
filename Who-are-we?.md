@@ -1,0 +1,1 @@
+The Clinical Core is responsible for overseeing all clinical assessments conducted in our section. We conduct training sessions, supervision of clinical assessors, and help faculty/staff access the clinical data. Our clinical assessments examine psychosis and other psychopathology in children, adolescents, and adults. Please see below for further information about our core. 
