@@ -15,4 +15,6 @@ Our clinical assessments examine psychosis and other psychopathology in children
 
 * **C-SSRS (Columbia Suicide Severity Rating Scale):** This is a quick and efficient way to measure suicidal thinking and behavior. There is a free online training that can be accessed here: https://cssrs.columbia.edu/training/training-research-setting/
 
-* **Global Functioning: Role (GF: Role) and Global Functioning Social (GF: Social):** These are brief and easy to use scales that assess role and social functioning independently from one another.
+* **Global Functioning: Role (GF: Role) and Global Functioning Social (GF: Social):** These are brief and easy to use interviews that assess role and social functioning independently and allow to assess for functional impairments or declines. 
+
+* **FIGS (Family Interview for Genetic Studies):** In this interview, participants are asked to provide diagnostic information about relatives in the pedigrees being studied (e.g., first degree relatives). Please note that CHOP and Penn have different guidelines on what information can be collected during the FIGS, bringing up the point that family members did not consent to release information about their mental health history in the current study.
