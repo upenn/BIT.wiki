@@ -1,4 +1,4 @@
-## Who we are
+## Who We Are and What We Do
 The Clinical Core is responsible for overseeing the clinical assessments conducted in our section. We conduct training and didactic sessions, supervision of clinical assessors, implementation and management of clinical assessment procedures in our databases, and we help faculty/staff access the clinical data.
 
 Our clinical assessments examine psychopathology in children, adolescents, and adults. We currently administer the below clinical assessments and offer training services for each of these interviews. **_If your protocol is planning to implement a clinical interview that is not on the below list, please don't hesitate to reach out with training or implementation needs._**
