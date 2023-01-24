@@ -1,3 +1,4 @@
+## Who we are
 The Clinical Core is responsible for overseeing the clinical assessments conducted in our section. We conduct training and didactic sessions, supervision of clinical assessors, implementation and management of clinical assessment procedures in our databases, and we help faculty/staff access the clinical data.
 
 Our clinical assessments examine psychopathology in children, adolescents, and adults. We currently administer the below clinical assessments and offer training services for each of these interviews. **_If your protocol is planning to implement a clinical interview that is not on the below list, please don't hesitate to reach out with training or implementation needs._**
@@ -21,3 +22,18 @@ Our clinical assessments examine psychopathology in children, adolescents, and a
 * **FIGS (Family Interview for Genetic Studies):** In this interview, participants are asked to provide information on their family mental health history, typically just for their first degree relatives. Please note that CHOP and Penn have different guidelines on what information can be collected during the FIGS, bringing up the point that family members did not consent to release information about their mental health history in the current study.
 
 * **Self-report scales:** Our section also utilizes a number of different self-report scales to assess psychopathology symptoms, environmental risk factors, substance use, among other areas of interest. We have a common battery of self-report scales (REDCap Project: Common Self-report Scales #collection), which is a fixed order battery that was implemented in many projects. We are also working on developing a new LiBI battery of recommended self-report measures. A complete list of self-report scales that are currently in use can be found here - ~~~NEED LINK~~~
+
+## Clinical Training
+Clinical training is led by Dr. Monica Calkins, PhD, the Director of the Clinical Core and Sage Rush-Goebel, M.S.Ed., the Clinical Research Manager (CRM) for the section. 
+
+Training is tailored to the specific interview; however, it generally follows the below procedure:
+1. Pre-training assigned readings and gaining familiarity with the interview
+2. Didactic sessions, including section by section or item by item review
+3. Training exercises - group and individual 
+4. Mock sessions
+5. Supervised mock sessions with the CRM 
+6. Observations (trainee administers the interview to the participant with either the Director or CRM observing) and feedback sessions where the Director or CRM provide feedback on the observed session. 
+
+Depending on the clinical interview (e.g., GOASSESS, CAPA), the number of observation sessions needed for certification varies. Highly structured interviews require less observations than semi-structured interviews. 
+
+Every 6 months, assessors are re-observed to ensure administration is conducted in a standardized and reliable manner.
