@@ -58,6 +58,10 @@ An installer for Microsoft Office can be downloaded using the [Office 365 Mail P
 
 ### Penn Medicine/UPHS VPN (F5)
 
+Download the [UPHS VPN application](https://www.uphs.upenn.edu/network/index_vpn.html)
+
+Authenticate using UPHS username and password. It will also do a DUO-Mobile Push as a second layer security authentication.
+
 ## Penn Managed Systems
 
 ### PennKey Account & Password Reset
