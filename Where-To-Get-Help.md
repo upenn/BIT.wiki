@@ -44,9 +44,17 @@
 
 ### Penn Medicine Account & Password Reset
 
+[Penn Medicine Password Reset](https://reset.uphs.upenn.edu/)
+
+If you are unable to reset your password using the online password reset call the UPHS Help Desk: 215-662-7474
+
 ### Penn Medicine Mail
 
+[Penn Medicine Office 365 Mail Portal](https://mail.pennmedicine.upenn.edu)
+
 ### Microsoft Office
+
+An installer for Microsoft Office can be downloaded using the [Office 365 Mail Portal](https://mail.pennmedicine.upenn.edu). After downloading and installing, upon first opening Outlook, you will be required to log in with your First.Last@pennmedicine.upenn.edu email address to activate the Office license.
 
 ### Penn Medicine/UPHS VPN (F5)
 
@@ -73,6 +81,10 @@
 Reset your PMACS password at [PMACS Self Service Reset](https://reset.pmacs.upenn.edu/showLogin.cc)
 
 ### PMACS VPN (Pulse)
+
+Download and set up the [Pulse Secure app](https://remote.pmacs.upenn.edu) to access PMACS VPN.
+
+After installing the Pulse Secure application, add vpn.pmacs.upenn.edu to the connection list and connect to the VPN. You will be prompted to enter your PMACS username and password, and then a "secondary password". The secondary password is the word **push** in all lowercase. A push notification will be sent to the DUO app on your phone. (For help setting up DUO, please refer to the Phone section of the onboarding page).
 
 ## CHOP Managed Systems
 
