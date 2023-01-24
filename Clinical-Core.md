@@ -36,4 +36,10 @@ Training is tailored to the specific interview; however, it generally follows th
 
 Depending on the clinical interview (e.g., GOASSESS, CAPA), the number of observation sessions needed for certification varies. Highly structured interviews require less observations than semi-structured interviews. 
 
-Every 6 months, assessors are re-observed to ensure administration is conducted in a standardized and reliable manner.
+Every 6-12months, assessors are re-observed to ensure administration is conducted in a standardized and reliable manner.
+
+## Clinical Core SOPs
+
+All of our clinical core SOPs can be found on Saturn at this file path: new_directory_structure/clinical_assessment/sops
+
+The CRM does a general overview of the SOPs for all new staff during their BIT onboarding process.
