@@ -86,7 +86,7 @@ Download and set up the [Pulse Secure app](https://remote.pmacs.upenn.edu) to ac
 
 After installing the Pulse Secure application, add vpn.pmacs.upenn.edu to the connection list and connect to the VPN. You will be prompted to enter your PMACS username and password, and then a "secondary password". The secondary password is the word **push** in all lowercase. A push notification will be sent to the DUO app on your phone.
 
-For help setting up DUO, please refer to the DUO Configuration section of the [BIT Onboarding](BIT Onboarding) page.
+For help setting up DUO, please refer to the DUO Configuration section of the [BIT Onboarding](BIT-Onboarding) page.
 
 ## CHOP Managed Systems
 
