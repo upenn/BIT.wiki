@@ -1,14 +1,14 @@
-## AppointmentPlus
+## Day Smart Appointments (previously AppointmentPlus)
 
-AppointmentPlus is the online scheduling system we use to schedule research appointments and reserve assessment rooms on 10 Gates.
+Day Smart Appointments is the online scheduling system we use to schedule research appointments and reserve assessment rooms on 10 Gates.
 
-Access AppointmentPlus at [appointmentplus.com](http://www.https://www.appointmentplus.com)
+Access Day Smart Appointments at [daysmartappointments.com](https://www.daysmartappointments.com)
 
-### AppointmentPlus Accounts
+### Day Smart Appointments Accounts
 
 Accounts are managed by the BIT team.
 
-Post in #it_issues on Slack to request an AppointmentPlus account if needed.
+Post in #it_issues on Slack to request a Day Smart account if needed.
 
 ## Analysis Software
 
