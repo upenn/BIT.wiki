@@ -8,7 +8,7 @@ The BIT team consists of the following members:
 * Lan Gao: Oracle Database Manager
 * Scott Troyan: REDCap Database Manager
 * Nina Laney: Penn/CHOP IRB Liaison
-* Sage Rush:  Clinical Data Liaison
+* Sage Rush-Goebel:  Clinical Data Liaison
 * Lauren White: Neurodevelopment Data Liaison
 * Andrew Zitelli: System Admin
 
