@@ -49,4 +49,6 @@ After certification, raters/assessors are re-observed to ensure administration i
 
 ## Clinical Core SOPs
 
-The CRM does a general overview of the SOPs for all new staff during their BIT onboarding process. All of our clinical core SOPs can be found on Saturn at this file path: new_directory_structure/clinical_assessment/sops
+The CRM does a general overview of the below SOPs found on Saturn for all raters/assessors during their BIT onboarding process. 
+* **Clinical Incident Reporting:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_03_08_2021
+* **Documentation:** /new_directory_structure/clinical_assessment/sops/documentation_sop_03_06_2020
