@@ -1,5 +1,5 @@
 ## Who We Are and What We Do
-The Clinical Core is made up of the Director of the Clinical Core (Monica Calkins, Ph.D.), the Clinical Research Manager (CRM; Sage Rush-Goebel, M.S.Ed.), and the coordinators who administer the assessments (also referred to as assessors or raters). The Clinical Core is responsible for overseeing the clinical assessments administered in our section. The Director and CRM conduct training and didactic sessions, offer supervision to raters/assessors, design and implement clinical assessments in our databases, and manage the clinical data.  
+The Clinical Core is made up of the Director of the Clinical Core (Monica Calkins, Ph.D.), the Clinical Research Manager (CRM; Sage Rush-Goebel, M.S.Ed.), and the coordinators who administer clinical assessments (also referred to as clinical assessors, raters, or interviewers). The Clinical Core is responsible for overseeing the clinical assessments administered in our section. The Director and CRM conduct training and didactic sessions, offer supervision to assessors/raters, design and implement clinical assessments in our databases, and manage the clinical data.  
 
 Clinical assessments (also referred to as clinical interviews) are used in research to evaluate symptoms, functioning, and outcome variables, and can allow for making research-grade diagnoses based on the American Psychiatric Association’s (APA's) Diagnostic and Statistical Manual for Mental Disorders (DSM). Clinical assessment measures are related to other data such as MRI, cognition, or biomarkers. 
 
@@ -36,16 +36,16 @@ The clinical assessments we use in our section examine psychiatric symptoms such
 ## Clinical Training
 The Clinical Core conducts comprehensive training programs to ensure high reliability, validity, and standardization across raters (also referred to as assessors or interviewers). Training is tailored to the specific clinical assessment; however, it generally follows the below procedure:
 
-1. Pre-training assigned readings and gaining familiarity with the interview
-2. Didactic sessions, including section by section or item by item review of the assessment or scale
-3. Training exercises - group and individual 
-4. Mock sessions with colleagues or peers
-5. Supervised mock sessions with the CRM 
-6. Observations where the trainee administers the interview to the participant with either the Director or CRM observing. Each observation is followed by a 1-2 hour feedback session where the observer provides feedback on the session. 
+1. Review pre-training materials such as assigned readings, interview manuals (if applicable), and gaining familiarity with the interview
+2. Attend didactic sessions, including section by section or item by item review of the assessment or scale
+3. Complete training exercises - group and individual 
+4. Mock sessions with colleagues or peers (where the trainee practices the interview)
+5. Supervised mock sessions with the CRM (where the trainee practices the interview with the CRM who provides real-time feedback and guidance)
+6. Observations where the trainee administers the interview to real participants with either the Director or CRM observing. Each observation is followed by a 1-2 hour feedback session where the observer provides feedback on the session. 
 
-The number of observation sessions needed for certification depends on the type of clinical interview (e.g., structured versus semi-structured). Structured interviews require less observations than semi-structured interviews and therefore typically take less time for certification. 
+The number of observation sessions needed for certification depends on the type of clinical interview (e.g., structured versus semi-structured). Structured interviews require less observations than semi-structured interviews and therefore typically take less time for trainees to be certified. Training time ranges from 1-6 months depending on a variety of factors such as the trainee's progress, participants showing up for scheduled appointments, participants endorsing enough symptoms for the observer to evaluate the trainee and so on. 
 
-Every 6-12 months, assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized manner.
+After certification, raters/assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized mannerm every 6-12 months.
 
 ## Clinical Core SOPs
 
