@@ -50,8 +50,10 @@ After certification, raters/assessors are re-observed to ensure administration i
 ## Clinical Core SOPs
 
 The CRM does a general overview of the below SOPs found on Saturn for all raters/assessors during their BIT onboarding process. 
-* **Clinical Incident Reporting _(what to do when a participant reports suicidal/homicidal thinking or child abuse)_:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[most recent version date]
-* **Documentation _(how to document note to files [NTF] and how to document interview responses and information during a clinical assessment):** /new_directory_structure/clinical_assessment/sops/documentation_sop_[most recent version date]
-* **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[most recent version date]
-* **Self Report Information and Generation _(how to generate self-report records and how to administer them)_:** /new_directory_structure/clinical_assessment/sops/self_report_scales_sop_[most recent version date]
-* **Interview Information and Generation _(how to generate interview records and complete post-review steps)_:** /new_directory_structure/clinical_assessment/sops/interview_generation_redcap_sop_[most recent version date]
+* **Documentation _(how to document note to files [NTF] and how to document interview responses and information during a clinical assessment)_:** /new_directory_structure/clinical_assessment/sops/documentation_sop_[version date]
+* **Interview Information and Generation _(how to generate interview records and complete post-review steps)_:** /new_directory_structure/clinical_assessment/sops/interview_generation_redcap_sop_[version date]
+* **Self Report Information and Generation _(how to generate self-report records and how to administer them)_:** /new_directory_structure/clinical_assessment/sops/self_report_scales_sop_[version date]
+* **Case Summary _(how to prepare narrative summary reports after diagnostic assessments)_:**
+* **Clinical Incident Reporting _(what to do when a participant reports suicidal/homicidal thinking or child abuse)_:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[version date]
+* **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[version date]
+* **COVID Modifications for GF: Role and GF: Social Interviews _(adjustments that were made to administration and scoring of GF interviews during COVID-19 pandemic_:** /new_directory_structure/clinical_assessment/sops/global_functioning_role_social_covid_mods_sop_[version date]
