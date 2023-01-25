@@ -53,8 +53,8 @@ The number of observation sessions needed for certification depends on the type 
 
 After certification, raters/assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized mannerm every 6-12 months.
 
-## Review Process
-For diagnostic assessments such as CAPA or SCID there are two forms of case review:
+## Case Review Process
+For structured interviews such as GOASSESS the rater is responsible for reviewing the item level data ensuring accuracy and completion. There is also a peer review process that adds a more thorough review of the data, ensuring the utmost accuracy and completion. For scales such as the PANSS or CDSS, the rater is responsible for reviewing the item level data and reaching out to their PI or the CRM if they have questions on ratings. For diagnostic assessments such as CAPA or SCID there are two forms of case review:
 1. **Case Conference**: Case Conference is where we come to a consensus on ratings and diagnoses for pts that are meeting for psychotic disorders or are meeting Prodromal/Clinical High Risk criteria. Psychologists, psychiatrists, raters/assessors, and students meet every week to review such cases. 
 2. **Low Risk Review (LRR; i.e., "Faculty Review")**: LRR is conducted by assigned faculty with the help of the CRM or the protocol rater. Participants who do not meet CHR criteria or for a psychotic disorder are reviewed via LRR. Faculty should follow the below steps to complete the LRR process. 
 
@@ -86,6 +86,7 @@ The CRM does a general overview of the below SOPs found on Saturn for all raters
 * **Clinical Incident Reporting _(what to do when a participant reports suicidal/homicidal thinking or child abuse)_:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[version date]
 * **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[version date]
 * **GF: Role and GF: Social Interviews COVID Modifications_(adjustments that were made to administration and scoring of GF interviews during COVID-19 pandemic_:** /new_directory_structure/clinical_assessment/sops/global_functioning_role_social_covid_mods_sop_[version date]
+* **Peer Review Process (_for interviews such as the GOASSESS there is a peer review process to ensure the utmost data accuracy and completion)_:** /new_directory_structure/clinical_assessment/sops/clinical_interview_peer_review_sop_[version date]
 
 ## General FAQ
 **My PI needs me to administer a clinical assessment. What do I do?**
