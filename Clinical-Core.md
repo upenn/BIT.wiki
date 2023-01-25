@@ -39,7 +39,7 @@ The clinical assessments we use in our section examine psychiatric symptoms such
 
 * **Self-report scales:** Our section also utilizes a number of different self-report scales to assess psychopathology symptoms, environmental risk factors, substance use, among other areas of interest. We have a common battery of self-report scales, which is a fixed order battery that was implemented in many projects around 2018 onwards. We are also working on developing a new LiBI battery of recommended self-report measures. A complete list of self-report scales that are currently in use can be found here on Oracle: https://bbldm.pmacs.upenn.edu/bblmain/redcapscale/protocolscale_retrieve.jsp
 
-## Clinical Training
+## Clinical training
 The Clinical Core conducts comprehensive training programs to ensure high reliability, validity, and standardization across raters (also referred to as assessors or interviewers). Training is tailored to the specific clinical assessment; however, it generally follows the below procedure:
 
 1. Review pre-training materials such as assigned readings, interview manuals (if applicable), and gaining familiarity with the interview
@@ -53,7 +53,7 @@ The number of observation sessions needed for certification depends on the type 
 
 After certification, raters/assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized mannerm every 6-12 months.
 
-## Case Review Process
+## Case review process
 For structured interviews such as GOASSESS the rater is responsible for reviewing the item level data ensuring accuracy and completion. There is also a peer review process that adds a more thorough review of the data, ensuring the utmost accuracy and completion. For scales such as the PANSS or CDSS, the rater is responsible for reviewing the item level data and reaching out to their PI or the CRM if they have questions on ratings. For diagnostic assessments such as CAPA or SCID there are two forms of case review:
 1. **Case Conference**: Case Conference is where we come to a consensus on ratings and diagnoses for pts that are meeting for psychotic disorders or are meeting Prodromal/Clinical High Risk criteria. Psychologists, psychiatrists, raters/assessors, and students meet every week to review such cases. 
 2. **Low Risk Review (LRR; i.e., "Faculty Review")**: LRR is conducted by assigned faculty with the help of the CRM or the protocol rater. Participants who do not meet CHR criteria or for a psychotic disorder are reviewed via LRR. Faculty should follow the below steps to complete the LRR process. 
@@ -118,7 +118,7 @@ No. The GOASSESS is a highly structured interview that does not allow for additi
 
 ## Other interview specific questions
 
-## Important Documentation Notes related to Clinical Assessment Data or Procedures
+## Important documentation notes
 * Beginning 12/19/2019 the Clinical Core began assigning DSM-5 diagnoses in addition to the DSM-IV diagnoses. All participants cased/reviewed on or after 12/19/2019 have an associated DSM-5 diagnosis(es). As of Spring 2022, clinical core and BIT are actively working on updating the Diagnosis Store in Oracle to enter the DSM-5 diagnoses there as well. For now, DSM-5 diagnoses can be found in the Common Interview Scales #collection project and Assessment & Diagnosis Entry #collection (depending on the protocol).
 DSM-5-TR was released in March 2022. You can read about updated changes here: https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2022.03.3.28 and https://www.psychiatry.org/newsroom/news-releases/apa-releases-diagnostic-and-statistical-manual-of-mental-disorders-fifth-edition-text-revision-dsm-5-tr
 On 5/2/2022, the new disorder "F43.8, Prolonged grief disorder" was added to the DSM-5 diagnosis table.
