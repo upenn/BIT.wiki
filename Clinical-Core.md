@@ -1,7 +1,7 @@
 ## Who We Are and What We Do
-The Clinical Core is responsible for overseeing the clinical assessments administered in our section. Clinical assessments (also referred to as clinical interviews) are used in research to evaluate symptoms, functioning, and outcome variables, and can allow for making research-grade DSM diagnoses.
+The Clinical Core is responsible for overseeing the clinical assessments administered in our section. Clinical assessments (also referred to as clinical interviews) are used in research to evaluate symptoms, functioning, and outcome variables, and can allow for making research-grade DSM diagnoses that can be related to other data such as MRI, cognition, or biomarkers. There are hundreds of different clinical assessments that intend to measure specific areas of interest. We conduct comprehensive rater-training protocols to ensure high reliability, validity, and standardization across our raters (also referred to as assessors). 
 
-We conduct training and didactic sessions, supervision of clinical assessors, implementation and management of clinical assessment procedures in our databases, and we help faculty/staff access the clinical data.
+The Clinical Core conducts training and didactic sessions, supervision of clinical assessors, implementation and management of clinical assessment procedures in our databases, and we help faculty/staff access the clinical data.
 
 Our clinical assessments examine psychopathology in children, adolescents, and adults. We currently administer the below clinical assessments and offer training services for each of these interviews. **_If your protocol is planning to implement a clinical interview that is not on the below list, please don't hesitate to reach out with training or implementation needs._**
 
