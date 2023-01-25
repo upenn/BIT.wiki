@@ -50,5 +50,8 @@ After certification, raters/assessors are re-observed to ensure administration i
 ## Clinical Core SOPs
 
 The CRM does a general overview of the below SOPs found on Saturn for all raters/assessors during their BIT onboarding process. 
-* **Clinical Incident Reporting:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_03_08_2021
-* **Documentation:** /new_directory_structure/clinical_assessment/sops/documentation_sop_03_06_2020
+* **Clinical Incident Reporting:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[most recent version date]
+* **Documentation:** /new_directory_structure/clinical_assessment/sops/documentation_sop_[most recent version date]
+* **Feedback Scheduling:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[most recent version date]
+* **Self Report Information and Generation:** /new_directory_structure/clinical_assessment/sops/self_report_scales_sop_[most recent version date]
+* **Interview Information and Generation:** /new_directory_structure/clinical_assessment/sops/interview_generation_redcap_sop_[most recent version date]
