@@ -48,8 +48,8 @@ The number of observation sessions needed for certification depends on the type 
 After certification, raters/assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized mannerm every 6-12 months.
 
 ## Clinical Core SOPs
-
 The CRM does a general overview of the below SOPs found on Saturn for all raters/assessors during their BIT onboarding process. 
+
 * **Documentation _(how to document note to files [NTF] and how to document interview responses and information during a clinical assessment)_:** /new_directory_structure/clinical_assessment/sops/documentation_sop_[version date]
 * **Interview Generation and Information _(how to generate interview records and complete post-review steps)_:** /new_directory_structure/clinical_assessment/sops/interview_generation_redcap_sop_[version date]
 * **Self Report Generation and Information _(how to generate self-report records and how to administer them)_:** /new_directory_structure/clinical_assessment/sops/self_report_scales_sop_[version date]
@@ -57,3 +57,10 @@ The CRM does a general overview of the below SOPs found on Saturn for all raters
 * **Clinical Incident Reporting _(what to do when a participant reports suicidal/homicidal thinking or child abuse)_:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[version date]
 * **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[version date]
 * **GF: Role and GF: Social Interviews COVID Modifications_(adjustments that were made to administration and scoring of GF interviews during COVID-19 pandemic_:** /new_directory_structure/clinical_assessment/sops/global_functioning_role_social_covid_mods_sop_[version date]
+
+## FAQ
+**My PI needs me to administer a clinical assessment. What do I do?**
+Either your PI can train you on the measure if they prefer, or they can reach out to the Director and CRM to requesting you be trained on the measure. We will work with you to get you trained and certified on the measure ASAP. 
+
+**REDCap or the electronic system is down, how do I administer the assessments?**
+It is critical that you always have paper back up copies of the interview or self-report measure so you can still administer them if technology fails.
