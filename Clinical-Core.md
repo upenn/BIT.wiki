@@ -79,3 +79,11 @@ Most clinical interviews have an explicit time period written into the instructi
 
 **Can we make diagnoses from the GOASSESS?**
 No. The GOASSESS is a highly structured interview that does not allow for additional clinical probing, as in semi-structured interviews, which is needed to make accurate, valid, and reliable diagnoses. 
+
+## CAPA specific questions
+
+## SCID specific questions
+
+## GOASSESS specific questions
+
+## Other interview specific questions
