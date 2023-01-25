@@ -1,11 +1,13 @@
-## Who We Are and What We Do
+## Who make up the Clinical Core and what do they do?
 The Clinical Core is made up of the Director of the Clinical Core (Monica Calkins, Ph.D.), the Clinical Research Manager (CRM; Sage Rush-Goebel, M.S.Ed.), and the coordinators who administer clinical assessments (also referred to as clinical assessors, raters, or interviewers). The Clinical Core is responsible for overseeing the clinical assessments administered in our section. The Director and CRM conduct training and didactic sessions, offer supervision to assessors/raters, design and implement clinical assessments in our databases, and manage the clinical data.  
+
+## What are clinical assessments?
 
 Clinical assessments (also referred to as clinical interviews) are used in research to evaluate symptoms, functioning, and outcome variables, and can allow for making research-grade diagnoses based on the American Psychiatric Association’s (APA's) Diagnostic and Statistical Manual for Mental Disorders (DSM). Clinical assessment measures are related to other data such as MRI, cognition, or biomarkers. 
 
-## Types of Clinical Assessments
-
 There are many different clinical assessments/interviews that assess different domains. Some assessments are considered **"structured"** in which the rater must ask only the questions that are listed in the order they are listed and with the exact wording written on the instrument. As such these types of interviews require little clinical skill. There are also **"unstructured"** interviews where there are general guidelines for content areas but questions, their timing, order and so on are not scripted and as such require a high degree of clinical skill. These types of interviews are often used in clinical practice with patients and are never used in research as there is little to no standardization across interviewers. Lastly, there are **"semi-structured"** interviews where there are predetermined questions that the rater must ask but they also need to ask additional questions that are not written to make necessary ratings or gather needed information to solidify a diagnosis. These types of interviews require a good amount of clinical skill. 
+
+## What clinical assessments does the Neurodevelopment & Psychosis section use?
 
 The clinical assessments we use in our section examine psychiatric symptoms such as depression, mania, psychosis, and substance use, and personality traits in children, adolescents, and adults. We currently administer the below clinical assessments and offer training services for them. **_If your protocol is planning to use a clinical assessment/interview that is not on the below list, please do not hesitate to reach out to the Director and CRM with training or implementation needs._**
 
@@ -47,17 +49,6 @@ The number of observation sessions needed for certification depends on the type 
 
 After certification, raters/assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized mannerm every 6-12 months.
 
-## Clinical Core SOPs
-The CRM does a general overview of the below SOPs found on Saturn for all raters/assessors during their BIT onboarding process. 
-
-* **Documentation _(how to document note to files [NTF] and how to document interview responses and information during a clinical assessment)_:** /new_directory_structure/clinical_assessment/sops/documentation_sop_[version date]
-* **Interview Generation and Information _(how to generate interview records and complete post-review steps)_:** /new_directory_structure/clinical_assessment/sops/interview_generation_redcap_sop_[version date]
-* **Self Report Generation and Information _(how to generate self-report records and how to administer them)_:** /new_directory_structure/clinical_assessment/sops/self_report_scales_sop_[version date]
-* **Case Summary _(how to prepare narrative summary reports after diagnostic assessments)_:**
-* **Clinical Incident Reporting _(what to do when a participant reports suicidal/homicidal thinking or child abuse)_:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[version date]
-* **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[version date]
-* **GF: Role and GF: Social Interviews COVID Modifications_(adjustments that were made to administration and scoring of GF interviews during COVID-19 pandemic_:** /new_directory_structure/clinical_assessment/sops/global_functioning_role_social_covid_mods_sop_[version date]
-
 ## Review Process
 For diagnostic assessments such as CAPA or SCID there are two forms of case review:
 1. **Case Conference**: Case Conference is where we come to a consensus on ratings and diagnoses for pts that are meeting for psychotic disorders or are meeting Prodromal/Clinical High Risk criteria. Psychologists, psychiatrists, raters/assessors, and students meet every week to review such cases. 
@@ -80,6 +71,17 @@ b. Indicate whether you agree or disagree with the assessor's impressions. If yo
 
 **SAVE AND EXIT RECORD**
 8. To close and exit, scroll to the bottom of the page and select Save & Exit Record (you may need to click on the drop down arrow and choose it there). Return to the report by following Step 4 and continue with the other records.
+
+## Clinical Core SOPs
+The CRM does a general overview of the below SOPs found on Saturn for all raters/assessors during their BIT onboarding process. 
+
+* **Documentation _(how to document note to files [NTF] and how to document interview responses and information during a clinical assessment)_:** /new_directory_structure/clinical_assessment/sops/documentation_sop_[version date]
+* **Interview Generation and Information _(how to generate interview records and complete post-review steps)_:** /new_directory_structure/clinical_assessment/sops/interview_generation_redcap_sop_[version date]
+* **Self Report Generation and Information _(how to generate self-report records and how to administer them)_:** /new_directory_structure/clinical_assessment/sops/self_report_scales_sop_[version date]
+* **Case Summary _(how to prepare narrative summary reports after diagnostic assessments)_:**
+* **Clinical Incident Reporting _(what to do when a participant reports suicidal/homicidal thinking or child abuse)_:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[version date]
+* **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[version date]
+* **GF: Role and GF: Social Interviews COVID Modifications_(adjustments that were made to administration and scoring of GF interviews during COVID-19 pandemic_:** /new_directory_structure/clinical_assessment/sops/global_functioning_role_social_covid_mods_sop_[version date]
 
 ## General FAQ
 **My PI needs me to administer a clinical assessment. What do I do?**
