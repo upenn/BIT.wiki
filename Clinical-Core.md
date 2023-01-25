@@ -58,6 +58,29 @@ The CRM does a general overview of the below SOPs found on Saturn for all raters
 * **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[version date]
 * **GF: Role and GF: Social Interviews COVID Modifications_(adjustments that were made to administration and scoring of GF interviews during COVID-19 pandemic_:** /new_directory_structure/clinical_assessment/sops/global_functioning_role_social_covid_mods_sop_[version date]
 
+## Review Process
+For diagnostic assessments such as CAPA or SCID there are two forms of case review:
+1. **Case Conference**: Case Conference is where we come to a consensus on ratings and diagnoses for pts that are meeting for psychotic disorders or are meeting Prodromal/Clinical High Risk criteria. Psychologists, psychiatrists, raters/assessors, and students meet every week to review such cases. 
+2. **Low Risk Review (LRR; i.e., "Faculty Review")**: LRR is conducted by assigned faculty with the help of the CRM or the protocol rater. Participants who do not meet CHR criteria or for a psychotic disorder are reviewed via LRR. Faculty should follow the below steps to complete the LRR process. 
+
+**ACCESSING PARTICIPANT RECORD**
+1. Log onto the BBL Redcap Server: https://axis.med.upenn.edu/
+2. Click on "My Projects" towards the upper left-hand side
+3. Go to "Common Interview Scales #collection" project
+4. On the left-hand side, you will see "Reports" under the "Data Collection" and "Applications" tabs. Under the "Reports" tab, click on your respective protocol's LRR project e.g., Low Risk Review Report (Raquel), Low Risk Review Report (Monica), etc
+5. Click on the link/number underneath "REDCap ID" to navigate to the record that needs review.
+
+**REVIEWING THE SUMMARY**
+6. On the left-hand side, you will see all of the Interview Sections. Click “Narrative Summary Print” and review the summary (it will also include the assessor's diagnostic impression and ratings).
+
+**CLINICIAN DATA ENTRY/DOCUMENTATION**
+7. After reviewing the summary, navigate to the left-hand side again and click on "Review Documentation". There are 2 things you will need to edit/mark at the top of this page:
+a. Fill in the date of review (i.e., "Consensus Date") and check your name under "Consensus/Reviewing Faculty".
+b. Indicate whether you agree or disagree with the assessor's impressions. If you disagree, add what needs to be changed in the note field.
+
+**SAVE AND EXIT RECORD**
+8. To close and exit, scroll to the bottom of the page and select Save & Exit Record (you may need to click on the drop down arrow and choose it there). Return to the report by following Step 4 and continue with the other records.
+
 ## General FAQ
 **My PI needs me to administer a clinical assessment. What do I do?**
 Either your PI can train you on the measure, or they can reach out to the Director and CRM to requesting you be trained on the measure. We will work with you to get you trained and certified on the measure ASAP. 
