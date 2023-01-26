@@ -61,7 +61,7 @@ For structured interviews such as GOASSESS the rater is responsible for reviewin
 1. **Case Conference**: Case Conference is where we come to a consensus on ratings and diagnoses for pts that are meeting for psychotic disorders or are meeting Prodromal/Clinical High Risk criteria. Psychologists, psychiatrists, raters/assessors, and students meet every week to review such cases. 
 2. **Low Risk Review (LRR; i.e., "Faculty Review")**: LRR is conducted by assigned faculty with the help of the CRM or the protocol rater. Participants who do not meet CHR criteria or for a psychotic disorder are reviewed via LRR. For internal diagnostic interviews (e.g., CAPA, SCID), faculty should follow the below steps to complete the LRR process. For multi-site studies the review process is handled separately and per project. 
 
-1. Log onto the BBL Redcap Server: https://axis.med.upenn.edu/
+1. Log onto the Neurospych REDCap Server: https://axis.med.upenn.edu/
 2. Click on "My Projects" towards the upper left-hand side
 3. Go to "Common Interview Scales #collection" project
 4. On the left-hand side, you will see "Reports" under the "Data Collection" and "Applications" tabs. Under the "Reports" tab, click on your respective protocol's LRR project e.g., Low Risk Review Report (Raquel), Low Risk Review Report (Monica), etc
