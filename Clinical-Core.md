@@ -94,25 +94,25 @@ The CRM does a general overview of the below SOPs found on Saturn for all raters
 
 ## General FAQ
 **My PI needs me to administer a clinical assessment. What do I do?**
-Either your PI can train you on the measure, or they can reach out to the Director and CRM requesting you be trained on the measure. We will work with you to get you trained and certified on the measure ASAP. 
+* Either your PI can train you on the measure, or they can reach out to the Director and CRM requesting you be trained on the measure. We will work with you to get you trained and certified on the measure ASAP. 
 
-**REDCap or the electronic database I use for my assessment is down, what should I do?**
-It is critical that you always have back up paper copies of the interview or self-report measure so you can still administer them if technology fails. For self-report measures, however, if the participant is not onsite then you may need to reschedule the visit for when the system is working. 
+**REDCap or the electronic platform I use for my assessment is down, what should I do?**
+* It is critical that you always have back up paper copies of the interview or self-report measure so you can still administer them if technology fails. For self-report measures, however, if the participant is not onsite then you may need to reschedule the visit for when the system is working. 
 
 **What do I do if my participant reports suicidal thinking or behavior?**
-Please refer to the Clinical Incident Reporting SOP for information on what questions to ask, how to respond, who to contact, and so on. 
+* Please refer to the Clinical Incident Reporting SOP for information on what questions to ask, how to respond, who to contact, and so on. 
 
 **Where does the clinical data live?**
-DSM-IV diagnoses are entered in Oracle under the "Diagnosis" table. DSM-5 diagnoses currently live in REDCap, though we are actively working on moving these to Oracle as well. SIPS data are entered in Oracle under the "Scales" table. NetSCID data is downloaded in reports and saved to Saturn or bblrepo.
+* DSM-IV diagnoses are entered in Oracle under the "Diagnosis" table. DSM-5 diagnoses currently live in REDCap, though we are actively working on moving these to Oracle as well. SIPS data are entered in Oracle under the "Scales" table. NetSCID data is downloaded in reports and saved to Saturn or bblrepo.
 
 **I created an interview record in REDCap that I don't need anymore (e.g., pt no-showed, testing record), what should I do?**
-Please send a link to the record on the #clinical Slack channel and tag the CRM. They can delete it for you. As always, please double check that there is no data included in the record before requesting for it to be deleted. 
+* Please send a link to the record on the #clinical Slack channel and tag the CRM. They can delete it for you. As always, please double check that there is no data included in the record before requesting for it to be deleted. 
 
 **How do I know what time period to use for the clinical interview?**
-Most clinical interviews have an explicit time period written into the instructions; for example the CDSS uses the past 2 weeks while the PANSS typically uses the past week. Clinical interviews can be used at follow up visits, though, and instead may focus on "since the last interview" time period whether that is past month, past 6 months, and so on. Diagnostic assessments typically focus on lifetime ratings and current ratings such as past month. It will be clearly communicated to you which time period you should use for the clinical interview. 
+* Most clinical interviews have an explicit time period written into the instructions; for example the CDSS uses the past 2 weeks while the PANSS typically uses the past week. Clinical interviews can be used at follow up visits, though, and instead may focus on "since the last interview" time period whether that is past month, past 6 months, and so on. Diagnostic assessments typically focus on lifetime ratings and current ratings such as past month. It will be clearly communicated to you which time period you should use for the clinical interview. 
 
 **Can we make diagnoses from the GOASSESS?**
-No. The GOASSESS is a highly structured interview that does not allow for additional clinical probing, as in semi-structured interviews, which is needed to make accurate, valid, and reliable diagnoses. 
+* No. The GOASSESS is a highly structured interview that does not allow for additional clinical probing, as in semi-structured interviews, which is needed to make accurate, valid, and reliable diagnoses. 
 
 ## CAPA specific questions
 
