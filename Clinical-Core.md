@@ -75,24 +75,32 @@ For structured interviews such as GOASSESS the rater is responsible for reviewin
 ## Clinical Core SOPs
 The CRM does a general overview of the below SOPs found on Saturn for all raters/assessors during their BIT onboarding process. 
 
-* **Documentation _(how to document note to files [NTF] and how to document interview responses and information during a clinical assessment)_:** /new_directory_structure/clinical_assessment/sops/documentation_sop_[version date]
-* **Interview Generation and Information _(how to generate interview records and complete post-review steps)_:** /new_directory_structure/clinical_assessment/sops/interview_generation_redcap_sop_[version date]
-* **Self Report Generation and Information _(how to generate self-report records and how to administer them)_:** /new_directory_structure/clinical_assessment/sops/self_report_scales_sop_[version date]
+* **Documentation _(how to document note to files [NTF] and how to document interview responses and information during a clinical assessment)_:** 
+/new_directory_structure/clinical_assessment/sops/documentation_sop_[version date]
+* **Interview Generation and Information _(how to generate interview records and complete post-review steps)_:**
+/new_directory_structure/clinical_assessment/sops/interview_generation_redcap_sop_[version date]
+* **Self Report Generation and Information _(how to generate self-report records and how to administer them)_:**
+/new_directory_structure/clinical_assessment/sops/self_report_scales_sop_[version date]
 * **Case Summary _(how to prepare narrative summary reports after diagnostic assessments)_:**
-* **Clinical Incident Reporting _(what to do when a participant reports suicidal/homicidal thinking or child abuse)_:** /new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[version date]
-* **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:** /new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[version date]
-* **GF: Role and GF: Social Interviews COVID Modifications_(adjustments that were made to administration and scoring of GF interviews during COVID-19 pandemic_:** /new_directory_structure/clinical_assessment/sops/global_functioning_role_social_covid_mods_sop_[version date]
-* **Peer Review Process (_for interviews such as the GOASSESS there is a peer review process to ensure the utmost data accuracy and completion)_:** /new_directory_structure/clinical_assessment/sops/clinical_interview_peer_review_sop_[version date]
+/new_directory_structure/clinical_assessment/sops/case_summary_sop_[version date]
+* **Clinical Incident Reporting _(what to do when a participant reports suicidal/homicidal thinking or child abuse)_:**
+/new_directory_structure/clinical_assessment/sops/clinical_incident_reporting_sop_[version date]
+* **Feedback Scheduling _(how to set up clinician feedback sessions with participant and/or their family)_:**
+/new_directory_structure/clinical_assessment/sops/feedback_scheduling_sop_[version date]
+* **GF: Role and GF: Social Interviews COVID Modifications_(adjustments that were made to administration and scoring of GF interviews during COVID-19 pandemic_:**
+/new_directory_structure/clinical_assessment/sops/global_functioning_role_social_covid_mods_sop_[version date]
+* **Peer Review Process (_for interviews such as the GOASSESS there is a peer review process to ensure the utmost data accuracy and completion)_:** 
+/new_directory_structure/clinical_assessment/sops/clinical_interview_peer_review_sop_[version date]
 
 ## General FAQ
 **My PI needs me to administer a clinical assessment. What do I do?**
-Either your PI can train you on the measure, or they can reach out to the Director and CRM to requesting you be trained on the measure. We will work with you to get you trained and certified on the measure ASAP. 
+Either your PI can train you on the measure, or they can reach out to the Director and CRM requesting you be trained on the measure. We will work with you to get you trained and certified on the measure ASAP. 
 
 **REDCap or the electronic database I use for my assessment is down, what should I do?**
-It is critical that you always have back up paper copies of the interview or self-report measure so you can still administer them if technology fails.
+It is critical that you always have back up paper copies of the interview or self-report measure so you can still administer them if technology fails. For self-report measures, however, if the participant is not onsite then you may need to reschedule the visit for when the system is working. 
 
 **What do I do if my participant reports suicidal thinking or behavior?**
-Please refer to the Clinical Incident Reporting SOP for information on what questions to ask, how to respond, and so on. 
+Please refer to the Clinical Incident Reporting SOP for information on what questions to ask, how to respond, who to contact, and so on. 
 
 **Where does the clinical data live?**
 DSM-IV diagnoses are entered in Oracle under the "Diagnosis" table. DSM-5 diagnoses currently live in REDCap, though we are actively working on moving these to Oracle as well. SIPS data are entered in Oracle under the "Scales" table. NetSCID data is downloaded in reports and saved to Saturn or bblrepo.
@@ -101,7 +109,7 @@ DSM-IV diagnoses are entered in Oracle under the "Diagnosis" table. DSM-5 diagno
 Please send a link to the record on the #clinical Slack channel and tag the CRM. They can delete it for you. As always, please double check that there is no data included in the record before requesting for it to be deleted. 
 
 **How do I know what time period to use for the clinical interview?**
-Most clinical interviews have an explicit time period written into the instructions; for example the CDSS uses the past 2 weeks while the PANSS typically uses the past week. Though sometimes clinical interviews can be used at follow up visits and instead would just focus on "since the last interview" whether that is past month, past 6 months, and so on. Diagnostic assessments typically focus on lifetime ratings and current ratings such as past month. It should be clearly communicated to you which time period you should use for the clinical interview. 
+Most clinical interviews have an explicit time period written into the instructions; for example the CDSS uses the past 2 weeks while the PANSS typically uses the past week. Clinical interviews can be used at follow up visits, though, and instead may focus on "since the last interview" time period whether that is past month, past 6 months, and so on. Diagnostic assessments typically focus on lifetime ratings and current ratings such as past month. It will be clearly communicated to you which time period you should use for the clinical interview. 
 
 **Can we make diagnoses from the GOASSESS?**
 No. The GOASSESS is a highly structured interview that does not allow for additional clinical probing, as in semi-structured interviews, which is needed to make accurate, valid, and reliable diagnoses. 
