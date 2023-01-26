@@ -31,3 +31,9 @@ This is important for two reasons:
 2. Notifications – posting a reply in a thread automatically notifies people. Replies posted as new messages may never be seen by the intended member(s) (i.e. not everyone checks every message in every channel).
 
 https://slack.com/help/articles/115000769927-Use-threads-to-organize-discussions-
+
+## Statuses 
+
+You can set a status to indicate if you are unavailable such as if you are in a participant visit, meeting, PTO, sick, etc. This can help your team members know your whereabouts and if you're able to respond to a message. Follow the link for steps on how to set a status. 
+
+https://slack.com/help/articles/201864558-Set-your-Slack-status-and-availability
