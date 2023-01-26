@@ -114,3 +114,7 @@ Servers are backed up nightly using an industry-standard backup product (current
 
 |OLD BBLID       | NEW BBLID  | DATE OF CHANGE  | Notes  |
 | ------------- |:-------------:| -----:|----------------------------:|
+
+## FAQ
+**In the SES section under Visit/Demos Entry, how should we report data for people who are living in dorms for college? For example, my participant yesterday was living with her parents for Winter Break but going back to the dorms for school soon. She also reported her own income although she is mainly supported by her parents.**
+* For the question "what best describes your current living arrangement", dorms would be counted under "in a group/boarding/rooming house". You can code this even though she is at her parents house for a short break. If she is mainly supported by her parents, you should code the "main source of personal income" as "contributions from family/spouse/partner". 
