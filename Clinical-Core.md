@@ -5,10 +5,10 @@ The Clinical Core is made up of the Director of the Clinical Core (Monica Calkin
 
 Clinical assessments (also referred to as clinical interviews) are used in research to evaluate symptoms, functioning, and outcome variables, and can allow for making research-grade diagnoses based on the American Psychiatric Association’s (APA's) Diagnostic and Statistical Manual for Mental Disorders (DSM). Clinical assessment measures are related to other data such as MRI, cognition, or biomarkers. 
 
-There are many different clinical assessments/interviews that assess different domains. 
-* Some assessments are considered **"structured"** in which the rater can only ask the questions that are listed in the order they are listed and with the exact wording written on the instrument. As such these types of interviews require little clinical skill. 
+There are many different clinical interviews that assess different domains, such as symptoms of depression, mania, anxiety, substance use, etc. There are also different ways we administer assessments. 
+* Some assessments are administered as **"structured"** interviews in which the rater can only ask the questions that are listed in the order they are listed and with the exact wording written on the instrument. As such these types of interviews require little clinical skill. 
 * There are also **"unstructured"** interviews where there are general guidelines for content areas but questions, their timing, order and so on are not scripted and as such require a high degree of clinical training and skill. These types of interviews are often used in clinical settings with patients and are rarely used in research with the exception of a Natural Language Processing (NLP) interview.
-* Lastly, there are **"semi-structured"** interviews where there are predetermined questions that the rater must ask verbatim but also the rater needs to ask additional clinical probes that are not written to make necessary ratings or gather needed information to solidify a diagnosis. These types of interviews require a good amount of clinical training and skill. 
+* Lastly, there are **"semi-structured"** interviews, which are in between structured and unstructured. There are predetermined questions that the rater must ask verbatim but also the rater needs to ask additional clinical probes that are not written to make necessary ratings and gather information needed to solidify a diagnosis. These types of interviews require a good amount of clinical training and skill. 
 
 ## Which clinical assessments does the Neurodevelopment & Psychosis section use?
 
@@ -36,9 +36,9 @@ The clinical assessments we use in our section examine psychiatric symptoms such
 
 * **FIGS (Family Interview for Genetic Studies):** In this interview, participants are asked to provide information on their family mental health history, typically for their first degree relatives. Please note that CHOP and Penn have different guidelines on what information can be collected during the FIGS, bringing up the issue that family members did not consent to release information about their mental health history in the current study.
 
-* **BPRS ():**
+* **BPRS (Brief Psychiatric Rating Scale):** The BPRS is another common scale used in schizophrenia research and clinical trials. It measures a wide range of symptoms and experiences such as somatic concern, anxiety, depression, suicidality, positive symptoms, etc. It also has a number of items that are based solely on the rater's observation such as affect, emotional withdrawal, distractibility, etc. 
 
-* **NSI-PR ():**
+* **NSI-PR (Negative Symptoms Inventory-Psychosis Risk):** The NSI-PR was designed to assess negative symptoms in a Prodromal/Clinical High Risk for Psychosis population. It includes 5 domains: avolition, asociality, anhedonia, blunted affect, and alogia. 
 
 * **Self-report scales:** Our section also utilizes a number of different self-report scales to assess psychopathology symptoms, environmental risk factors, substance use, among other areas of interest. We have a common battery of self-report scales, which is a fixed order battery that was implemented in many projects around 2018 onwards. We are also working on developing a new LiBI battery of recommended self-report measures. A complete list of self-report scales that are currently in use can be found here on Oracle: https://bbldm.pmacs.upenn.edu/bblmain/redcapscale/protocolscale_retrieve.jsp
 
@@ -97,7 +97,7 @@ The CRM does a general overview of the below SOPs found on Saturn for all raters
 * Either your PI can train you on the measure, or they can reach out to the Director and CRM requesting you be trained on the measure. We will work with you to get you trained and certified on the measure ASAP. 
 
 **REDCap or the electronic platform I use for my assessment is down, what should I do?**
-* It is critical that you always have back up paper copies of the interview or self-report measure so you can still administer them if technology fails. For self-report measures, however, if the participant is not onsite then you may need to reschedule the visit for when the system is working. 
+* It is critical that you always have back up paper copies of the interview or self-report measure so you can still administer them if technology fails. For self-report measures, however, if the participant is not onsite then you may need to reschedule the visit for when the platform is working. 
 
 **What do I do if my participant reports suicidal thinking or behavior?**
 * Please refer to the Clinical Incident Reporting SOP for information on what questions to ask, how to respond, who to contact, and so on. 
@@ -108,19 +108,23 @@ The CRM does a general overview of the below SOPs found on Saturn for all raters
 **I created an interview record in REDCap that I don't need anymore (e.g., pt no-showed, testing record), what should I do?**
 * Please send a link to the record on the #clinical Slack channel and tag the CRM. They can delete it for you. As always, please double check that there is no data included in the record before requesting for it to be deleted. 
 
-**How do I know what time period to use for the clinical interview?**
-* Most clinical interviews have an explicit time period written into the instructions; for example the CDSS uses the past 2 weeks while the PANSS typically uses the past week. Clinical interviews can be used at follow up visits, though, and instead may focus on "since the last interview" time period whether that is past month, past 6 months, and so on. Diagnostic assessments typically focus on lifetime ratings and current ratings such as past month. It will be clearly communicated to you which time period you should use for the clinical interview. 
-
 **Can we make diagnoses from the GOASSESS?**
 * No. The GOASSESS is a highly structured interview that does not allow for additional clinical probing, as in semi-structured interviews, which is needed to make accurate, valid, and reliable diagnoses. 
 
+**What interviews can provide diagnoses?**
+* Diagnostic assessments such as the CAPA and SCID can be used if your protocol needs diagnoses for your participants. If you need to assess for prodromal/clinical high risk for psychosis then you should use the SIPS (which is typically a part of the CAPA). 
+
 ## CAPA specific questions
+**If a participant's PCP prescribes psychiatric medicine should I code that as yes to the question about mental health treatment under the General Probes section?**
+* Yes. PCP's count under "...or some other professional" and it is important to capture that they have talked to a PCP about problems with their moods or behaviors, which led to the prescribed medication. You would need to clarify, however, the number of sessions with the PCP where they discussed problems with their mood or behaviors to accurately reflect the number of talk sessions related to mental or behavioral health problems. 
 
 ## SCID specific questions
 
 ## GOASSESS specific questions
 
 ## Other interview specific questions
+**How do I know what time period to use for the clinical interview?**
+* Most clinical interviews have an explicit time period written into the instructions; for example the CDSS uses the past 2 weeks while the PANSS typically uses the past week. Clinical interviews can be used at follow up visits, though, and instead may focus on "since the last interview" time period whether that is past month, past 6 months, and so on. Diagnostic assessments typically focus on lifetime ratings and current ratings such as past month. It will be clearly communicated to you which time period you should use for the clinical interview. 
 
 ## Important documentation notes
 * Beginning 12/19/2019 the Clinical Core began assigning DSM-5 diagnoses in addition to the DSM-IV diagnoses. All participants cased/reviewed on or after 12/19/2019 have an associated DSM-5 diagnosis(es). As of Spring 2022, clinical core and BIT are actively working on updating the Diagnosis Store in Oracle to enter the DSM-5 diagnoses there as well. For now, DSM-5 diagnoses can be found in the Common Interview Scales #collection project and Assessment & Diagnosis Entry #collection (depending on the protocol).
