@@ -112,7 +112,7 @@ The CRM does a general overview of the below SOPs found on Saturn for all raters
 * No. The GOASSESS is a highly structured interview that does not allow for additional clinical probing, as in semi-structured interviews, which is needed to make accurate, valid, and reliable diagnoses. 
 
 **What interviews can provide diagnoses?**
-* Diagnostic assessments such as the CAPA and SCID can be used if your protocol needs diagnoses for your participants. If you need to assess for prodromal/clinical high risk for psychosis then you should use the SIPS (which is typically a part of the CAPA). 
+* The CAPA, SIPS, and SCID are considered to be "diagnostic assessments", which means they allow for research-grade DSM diagnoses to be made. It should be noted that the SIPS is typically used in Prodromal/Clinical High Risk for Psychosis populations and the CHR "grouping" is not actually a DSM diagnosis. 
 
 ## CAPA specific questions
 **If a participant's PCP prescribes psychiatric medicine should I code that as yes to the question about mental health treatment under the General Probes section?**
