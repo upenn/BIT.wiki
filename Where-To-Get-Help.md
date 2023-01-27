@@ -1,3 +1,9 @@
+## BIT Office Hours
+
+BIT Office Hours are held weekly on Tuesday at 3pm.
+
+* [BIT Office Hours Zoom link](https://pennmedicine.zoom.us/j/95275768241)
+
 ## Your Computer
 
 * For technical issues, post in the #it_issues channel
