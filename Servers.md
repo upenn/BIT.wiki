@@ -47,7 +47,7 @@ You must be on Penn Medicine WiFi or Ethernet network (from campus) or signed in
 * Open File Explorer and then click “This PC” in the left-hand pane.
 * Click “Map Network Drive” in the Network group of the Computer tab.
 * The Map Network Drive window will appear. In the text box next to “Drive,” select the Drive Letter that you’d like to use. You can use any letter that’s not currently used on your device. 
-* Type \\170.212.109.28\FOLDERNAME in the "Folder" text box.
+* Type `\\170.212.109.28\FOLDERNAME` in the "Folder" text box.
 * You can also select “Reconnect at Sign-in” if you’d like to connect each time you log in to your device.
 * Enter your saturn username (same as your pennkey) and saturn password (not the same as your pennkey password)
 * If you do not remember your password or have trouble connecting, post request to reset on Slack channel #it_issues
