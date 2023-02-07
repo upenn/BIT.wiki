@@ -3,7 +3,7 @@ The Clinical Core is made up of the Director of the Clinical Core (Monica Calkin
 
 ## What are clinical assessments?
 
-Clinical assessments (also referred to as clinical interviews) are used in research to evaluate symptoms, functioning, and outcome variables, and can allow for making research-grade diagnoses based on the American Psychiatric Association’s (APA's) Diagnostic and Statistical Manual for Mental Disorders (DSM). Clinical assessment measures are related to other data such as MRI, cognition, or biomarkers. 
+Clinical assessments (also referred to as clinical interviews) are used in research to evaluate symptoms, functioning, and outcome variables, and can allow for making research-grade diagnoses based on the American Psychiatric Association’s (APA's) Diagnostic and Statistical Manual for Mental Disorders (DSM). Clinical data are related to other data such as MRI, cognition, or biomarkers. 
 
 There are many different clinical interviews that assess different domains, such as symptoms of depression, mania, anxiety, substance use, etc. There are also different ways we administer assessments. 
 * Some assessments are administered as **"structured"** interviews in which the rater can only ask the questions that are listed in the order they are listed and with the exact wording written on the instrument. As such these types of interviews require little clinical skill. 
@@ -45,19 +45,23 @@ The clinical assessments we use in our section examine psychiatric symptoms such
 ## Clinical training
 The Clinical Core conducts comprehensive training programs to ensure high reliability, validity, and standardization across raters (also referred to as assessors or interviewers). Training is tailored to the specific clinical assessment; however, it generally follows the below procedure:
 
-1. Review pre-training materials such as assigned readings, interview manuals (if applicable), and gaining familiarity with the interview
-2. Attend didactic sessions, including section by section or item by item review of the assessment or scale
-3. Complete training exercises - group and individual 
+1. Trainee reviews pre-training materials such as assigned readings, interview manuals (if applicable), and gaining familiarity with the interview
+2. Trainee attends didactic sessions, including section by section or item by item review of the assessment or scale
+3. Trainee completes training exercises - group and individual 
 4. Mock sessions with colleagues or peers (where the trainee practices the interview)
 5. Supervised mock sessions with the CRM (where the trainee practices the interview with the CRM who provides real-time feedback and guidance)
-6. Observations where the trainee administers the interview to real participants with either the Director or CRM observing. Each observation is followed by a 1-2 hour feedback session where the observer provides feedback on the session. 
+6. Trainee completes what are referred to as "observations" where the trainee administers the interview to real participants with either the Director or CRM observing. Each observation is followed by a 1-2 hour feedback session where the observer provides feedback, guidance, rating and diagnoses (if applicable) review, and answers any questions.  
 
 The number of observation sessions needed for certification depends on the type of clinical interview (e.g., structured versus semi-structured). Structured interviews require less observations than semi-structured interviews and therefore typically take less time for trainees to be certified. Training time ranges from 1-6 months depending on a variety of factors such as the trainee's progress, participants showing up for scheduled appointments, participants endorsing enough symptoms for the observer to evaluate the trainee and so on. 
 
 After certification, raters/assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized mannerm every 6-12 months.
 
-## Case review process
-For structured interviews such as GOASSESS the rater is responsible for reviewing the item level data ensuring accuracy and completion. There is also a peer review process that adds a more thorough review of the data, ensuring the utmost accuracy and completion. For scales such as the PANSS or CDSS, the rater is responsible for reviewing the item level data and reaching out to their PI or the CRM if they have questions on ratings. For diagnostic assessments such as CAPA or SCID there are two forms of case review:
+## Clinical data review process
+For structured interviews such as GOASSESS the rater is responsible for reviewing the item level data ensuring accuracy and completion. There is also a peer review process that adds a more thorough review of the data, ensuring the utmost accuracy and completion. 
+
+For briefer interviews such as the BPRS, PANSS or CDSS, the rater is responsible for reviewing the item level data and reaching out to their PI or the CRM if they have questions on ratings. 
+
+For diagnostic assessments such as CAPA or SCID there are two forms of "case" review:
 * **Case Conference**: Case Conference is where we come to a consensus on ratings and diagnoses for pts that are meeting for psychotic disorders or are meeting Prodromal/Clinical High Risk criteria. Psychologists, psychiatrists, raters/assessors, and students meet every week to review such cases. 
 * **Low Risk Review (LRR; i.e., "Faculty Review")**: LRR is conducted by assigned faculty with the help of the CRM or the protocol rater. Participants who do not meet CHR criteria or for a psychotic disorder are reviewed via LRR. For internal diagnostic interviews (e.g., CAPA, SCID), faculty should follow the below steps to complete the LRR process. For multi-site studies the review process is handled separately and per project. 
 
