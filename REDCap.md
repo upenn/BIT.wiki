@@ -89,7 +89,7 @@ If you need to reset your password (or any other account management) for other R
 
 ## Account Suspension
 
-For security reasons, all accounts automatically suspended after 180 days of inactivity (i.e. you do not log in).
+For security reasons, all accounts automatically suspended after 90 days of inactivity (i.e. you do not log in).
 
 Student accounts automatically suspend at the end of the current semester if not end date is specified (supervisors are notified beforehand if their access needs to be extended).
 
