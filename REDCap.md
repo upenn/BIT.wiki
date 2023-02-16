@@ -120,3 +120,7 @@ The above applies exclusively to the BBL REDCap server, axis.med.upenn.edu.
 
 * banshee.uphs.upenn.edu was a BBL REDCap collection server, it was retired and data was archived to psycha1
 * selkie.uphs.upenn.edu was a BBL REDCap data repository server, it was retired and data was archived to psycha1
+
+## Further Reading
+
+[A beginner’s guide to avoiding Protected Health Information (PHI) issues in clinical research – With how-to’s in REDCap Data Management Software](https://www.sciencedirect.com/science/article/pii/S1532046418301345)
