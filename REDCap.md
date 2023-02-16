@@ -123,4 +123,6 @@ The above applies exclusively to the BBL REDCap server, axis.med.upenn.edu.
 
 ## Further Reading
 
-[A beginner’s guide to avoiding Protected Health Information (PHI) issues in clinical research – With how-to’s in REDCap Data Management Software](https://www.sciencedirect.com/science/article/pii/S1532046418301345)
+### PHI and REDCap
+
+* [A beginner’s guide to avoiding Protected Health Information (PHI) issues in clinical research – With how-to’s in REDCap Data Management Software](https://www.sciencedirect.com/science/article/pii/S1532046418301345)
