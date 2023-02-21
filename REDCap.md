@@ -105,6 +105,8 @@ REDCap accounts for external servers must be requested by following their proced
 
 ## [[REDCap Two-Factor Authentication]]
 
+For security, we require two-factor authentication (2FA) to access our REDCap server. Instructions on [managing REDCap 2FA are here](REDCap Two-Factor Authentication).
+
 ## REDCap Servers
 
 The above applies exclusively to the BBL REDCap server, axis.med.upenn.edu.
