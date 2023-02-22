@@ -97,7 +97,7 @@ Student accounts automatically suspend at the end of the current semester if not
 
 ## REDCap Accounts
 
-REDCap accounts for axis.med.upenn.edu are requested on Slack ''after BIT onboarding is complete'' by the person training the new user.
+REDCap accounts for axis.med.upenn.edu are requested on Slack _after BIT onboarding is complete_ by the person training the new user.
 
 All new users must complete the _[REDCap: Best Practices for Maintaining HIPAA Compliance and Protecting Personal Health Information (PHI)](https://performancemanager4.successfactors.com/saml2/Login?company=71508P&RelayState=/sf/learning?destUrl=https%253a%252f%252fupenn%252eplateau%252ecom%252flearning%252fuser%252fdeeplink%255fredirect%252ejsp%253flinkId%253dONLINE%255fCONTENT%255fSTRUCTURE%2526componentID%253dUP%252e40009%252eITEM%252eREDCAPPHI%2526componentTypeID%253dDOC%2526revisionDate%253d1643722320000%2526fromSF%253dY&company=71508P&_s.crb=wDEu2aCJIIn3VVLPAIkwUpHhv1bLUVLQQxxeE5pybz8%253d)_ training on Workday (or KnowledgeLink if applicable) and submit their certificate of completion PDF.
 
