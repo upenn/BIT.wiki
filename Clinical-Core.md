@@ -54,7 +54,7 @@ The Clinical Core conducts comprehensive training programs to ensure high reliab
 
 The number of observation sessions needed for certification depends on the type of clinical interview (e.g., structured versus semi-structured). Structured interviews require less observations than semi-structured interviews and therefore typically take less time for trainees to be certified. Training time ranges from 1-6 months depending on a variety of factors such as the trainee's progress, participants showing up for scheduled appointments, participants endorsing enough symptoms for the observer to evaluate the trainee and so on. 
 
-After certification, raters/assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized mannerm every 6-12 months.
+After certification, raters/assessors are re-observed to ensure administration is conducted in a reliable, valid, and standardized manner every 6-12 months.
 
 ## Clinical data review process
 For structured interviews such as GOASSESS the rater is responsible for reviewing the item level data ensuring accuracy and completion. There is also a peer review process that adds a more thorough review of the data, ensuring the utmost accuracy and completion. 
