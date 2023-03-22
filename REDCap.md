@@ -101,6 +101,8 @@ REDCap accounts for axis.med.upenn.edu are requested on Slack _after BIT onboard
 
 All new users must complete the REDCap: Best Practices for Maintaining HIPAA Compliance and Protecting Personal Health Information (PHI) training on Workday (or KnowledgeLink for UPHS employees) and submit their certificate of completion PDF.
 
+You can retrieve the completion certificates in Workday go to [https://www.myworkday.com/upenn/learning](https://www.myworkday.com/upenn/learning) and select "Print Your Learning Certificates" from the left-hand menu. Enter the course name and Workday will generate the PDF for you to download.
+
 REDCap accounts for external servers must be requested by following their procedure for new accounts.
 
 ## [[REDCap Two-Factor Authentication]]
