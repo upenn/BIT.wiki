@@ -86,6 +86,8 @@ Authenticate using UPHS username and password. It will also do a DUO-Mobile Push
 
 [PMACS Service Desk (KACE)](https://helpdesk.pmacs.upenn.edu/userui/welcome.php)
 
+When filing a ticket select "Psychiatry Admin" for the Department/Center and enter "Neuropsych" in Office/Lab Affiliation.
+
 ### PMACS Account & Password Reset
 
 Reset your PMACS password at [PMACS Self Service Reset](https://reset.pmacs.upenn.edu/showLogin.cc)
