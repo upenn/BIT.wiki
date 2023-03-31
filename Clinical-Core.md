@@ -18,7 +18,7 @@ The clinical assessments we use in our section examine psychiatric symptoms such
 
 * **SCID (Structured Clinical Interview for DSM Disorders):** The SCID is a semi-structured interview for making diagnoses according to the diagnostic criteria published in the DSM. With the release of the fifth edition (DSM-5), the SCID for DSM-5 (SCID-5) was published in 2013 and is the latest version available. Our protocols utilizing the SCID currently access it through purchasing a license with NetSCID Telesage. You can read more about NetSCID and purchasing here: https://telesage.com/netscid-5/
 
-* **PSYCHS:** [ADD BLURB ABOUT PSYCHS]
+* **PSYCHS (**P**ositive **Sy**mptoms and Diagnostic Criteria for the **C**AARMS **H**armonized with the **S**IPS):** The PSYCHS is a new (as of 2022) CHR assessment that will likely become more widely used in the future. It includes 15 positive items (P1-P15) and allows you to formulate CHR groupings based on SIPS criteria and CAARMS criteria. 
 
 * **GOASSESS:** The GOASSESS is a highly structured comprehensive screener for many domains of psychopathology ranging from depression, mania, anxiety disorders, eating disorders, externalizing disorders such as ODD and Conduct and so on. Similar to the CAPA, the GOASSESS has been validated for ages 8 and up. When the GOASSESS is used with ages 8-10, only a collateral informant (i.e., parent or legal guardian) completes the interview, for ages 11-17 both the proband (i.e., the research participant) and collateral complete it, and for 18 and older typically only the proband completes the GOASSESS. There are current efforts underway in assessing the validity of using the GOASSESS with a younger population. 
 
