@@ -16,16 +16,13 @@ Ricoh Scanner Printer in Copy Room (Ricoh MP 4055)
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [Ricoh](http://www.ricoh-usa.com/downloads/popup/popup_manuals_drivers_download.aspx?path=http%3a%2f%2fsupport.ricoh.com%2fbb%2fhtml%2fdr_ut_e%2frc2%2fmodel%2fmp6001%2fmp6001en.htm)
 
-HP LaserJet in Kitchen (HP LaserJet 4700)
-* Address: 170.212.109.32
-* Protocol: LPD
-* Options: Duplex Printing Unit (yes)
-* May need to download the driver from [HP](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-4700-printer-series/473039)
-
 Brother Color Printer in Kitchen (Brother HL-L8260CDW series)
-* Address 10.179.219.110
+* Address 10.179.214.62
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [Brother](https://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=hll8260cdw_us_eu_as)
+
+HP LaserJet in Kitchen (HP LaserJet 4700)
+* Obsolete - will be removed and recycled
 
 ## Richards Printers
 
