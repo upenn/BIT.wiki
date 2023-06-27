@@ -1,4 +1,4 @@
-The BIT onboarding process takes 2-3 weeks where, based on the role, new personnel are familiarized with the BIT team, given an overview of lab/Penn systems, and granted access to these systems (including VPN).
+The BIT onboarding process takes 2-3 weeks where new personnel are familiarized with the BIT team, given an overview of section/Penn systems, and granted access to these systems (including VPN).
 
 ## First 2-3 Weeks
 
@@ -6,7 +6,7 @@ The BIT onboarding process takes 2-3 weeks where, based on the role, new personn
 * Stace submits your HIPAA/CITI certifications to the BIT team
 * The BIT team will confirm approval for access with your supervisor
 * Your Slack account will be created and the BIT team will create an onboarding channel for you
-* Penn/Neuropsych systems intro/access and computing Needs with Kosha
+* Penn/Neuropsych systems introduction, access, and computing needs with Kosha
 
 ## PennKey
 
@@ -25,17 +25,17 @@ https://www.isc.upenn.edu/how-to/two-step-faq
 PennKey along with Duo Mobile should be setup as part of administrative onboarding with Stace
 
 ## Penn ID
-Penn ID is a unique eight-digit number issued to all Penn employees and UPHS affliates. This is found on your Penncard. This is used sometimes for door access across Penn campus/Buidings
+Penn ID is a unique eight-digit number issued to all Penn employees and UPHS affliates. This is found on your Penncard. This is used sometimes for door access across Penn campus/Buidings.
 
 ## Penn Medicine Email and Microsoft Office
 
-Penn Medicine moved its email service to Microsoft 365 mail service called PennO365 in 2017
+Penn Medicine uses Microsoft 365 for email and Microsoft Office as part of Penn's PennO365 program.
 
-When you are onboarded with Stace, as part of the process you get your Penn Medicine email and Office 365 account setup with PennO365
+When you are onboarded with Stace, as part of the process you get your Penn Medicine email and Microsoft 365 account setup with PennO365.
 
-PennO365 provides all employees with access to Microsoft Office 365 ProPlus services and applications
+PennO365 provides all employees with access to Microsoft Office 365 ProPlus services and applications.
 
-* Office 365 ProPlus features a full version of Microsoft Office, which includes: Word, PowerPoint, Excel, OneNote, Outlook, Teams, and more
+     * Office 365 ProPlus features a full version of Microsoft Office, which includes: Word, PowerPoint, Excel, OneNote, Outlook, Teams, and more
      * As part of the PennO365 service, you can install the latest version of Microsoft Office 365 ProPlus on up to five personal computers and mobile devices
      * You also receive access to Microsoft Office Online and 1 TB of storage on OneDrive, Microsoft’s cloud data storage and collaboration service
 
