@@ -35,9 +35,9 @@ When you are onboarded with Stace, as part of the process you get your Penn Medi
 
 PennO365 provides all employees with access to Microsoft Office 365 ProPlus services and applications.
 
-     * Office 365 ProPlus features a full version of Microsoft Office, which includes: Word, PowerPoint, Excel, OneNote, Outlook, Teams, and more
-     * As part of the PennO365 service, you can install the latest version of Microsoft Office 365 ProPlus on up to five personal computers and mobile devices
-     * You also receive access to Microsoft Office Online and 1 TB of storage on OneDrive, Microsoft’s cloud data storage and collaboration service
+* Office 365 ProPlus features a full version of Microsoft Office, which includes: Word, PowerPoint, Excel, OneNote, Outlook, Teams, and more
+* As part of the PennO365 service, you can install the latest version of Microsoft Office 365 ProPlus on up to five personal computers and mobile devices
+* You also receive access to Microsoft Office Online and 1 TB of storage on OneDrive, Microsoft’s cloud data storage and collaboration service
 
 ### Accessing your Penn Medicine mail account
 
