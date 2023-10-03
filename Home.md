@@ -42,6 +42,10 @@ Slack is our messaging platform.
 
 Tableau is our data visualization software.
 
+### [[Flywheel]]
+
+Flywheel is our Neuroimaging database.
+
 ### [[Zendesk]]
 
 Zendesk is our ticketing software.
