@@ -28,12 +28,6 @@ HP LaserJet in Kitchen (HP LaserJet 4700)
 
 ### Richards Pod A
 
-<! -- Recycled Dell Color (Dell 5110CN)
-* Address: 10.150.12.197
-* Protocol: LPD
-* Options: Duplex Printing Unit (yes)
-* May need to download the driver from [Dell](https://www.dell.com/support/home/en-us/product-support/product/dell-5110cn/drivers)-->
-
 Xerox Multi-Function Printer & Scanner (Xerox C235 Color MFP)
 * Address: 10.150.12.183
 * Options: Duplex Printing Unit (yes)
