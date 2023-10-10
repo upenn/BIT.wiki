@@ -32,3 +32,8 @@ Zoom can be downloaded and installed from the [vendor](https://zoom.us/download)
 * Laptop/desktop/tablet with microphone and webcam
 * Zoom application (https://pennmedicine.zoom.us/download)
 * Internet connection
+
+### Zoom S.O.P.
+
+[BBL_Zoom_SOP.pdf](https://github.com/upenn/BIT/files/12861465/BBL_Zoom_SOP.pdf)
+
