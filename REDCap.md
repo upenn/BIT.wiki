@@ -91,7 +91,7 @@ If you need to reset your password (or any other account management) for other R
 
 For security reasons, all accounts automatically suspended after 90 days of inactivity (i.e. you do not log in).
 
-If your account is suspended you will need to request reactivation on Slack.
+If your account is suspended you will need to request reactivation in #it_issues on Slack.
 
 Student accounts automatically suspend at the end of the current semester if not end date is specified (supervisors are notified beforehand if their access needs to be extended).
 
