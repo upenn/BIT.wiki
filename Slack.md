@@ -37,14 +37,6 @@ Everyone when they start is added to the #general channel.
 
 Each study has a specific channel.
 
-There are some "fun" non-work Slack channels that you can join. To add yourself to a channel, hover to the right of Channels, click the + sign, click Browse channels, type the channel in, hover over it and click "Join". 
-
-* #diy_and_gardening
-* #cooking_and_baking
-* #lab-music
-* #laughter_is_the_best_medicine
-* #movies-tvshows-books
-
 ## Third-party Apps
 
 Given the nature of our lab communications (and privacy considerations for all internal and external Slack users) third-party app integrations data and privacy policies must be reviewed before installing to ensure that match lab, PSOM, UPHS, and university rules. Submit apps with the reason for installing to the BIT team.
