@@ -1,4 +1,4 @@
-The BBL Slack workspace is at https://pennbbl.slack.com
+The Neuropsych Slack workspace is at https://pennbbl.slack.com
 
 ## Accounts
 
