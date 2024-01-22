@@ -2,11 +2,11 @@
 
 BIT Office Hours are held weekly on Tuesday at 3pm.
 
-* The Zoom link is bookmarked at the top of the #it_issues channel
+* The Zoom link is bookmarked at the top of the #it_issues channel on Slack
 
 ## Your Computer
 
-* For technical issues, post in the #it_issues channel
+* For technical issues, post in the #it_issues channel on Slack
 
 ## BIT Managed Systems
 
