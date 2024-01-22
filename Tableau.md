@@ -1,12 +1,12 @@
 
-Tableau is our data visualization server.
+Tableau is our data visualization platform.
 
 ### Link
 https://prod-useast-b.online.tableau.com/#/site/upennnicc/explore
 
 ### Requirements
 * PMACS username and password to log in to the server.
-* Licenses are required to access the Tableau server. Slack Mrugank Salunke or Kosha Ruparel to get access.
+* Licenses are required to access the Tableau server. Slack Mrugank or Kosha to get access.
 
 ### Licenses
 There are three types of licenses currently offered by Tableau.
