@@ -1,17 +1,5 @@
 The Neurodevelopment & Psychosis Section Bioinformatics & IT Core (BIT) aims to provide IT and data support for all section members.
 
-## BIT Team Members
-The BIT team consists of the following members:
-* Ruben Gur: Faculty Lead
-* Monica Calkins:  Clinical Data Faculty Lead
-* Kosha Ruparel: Planning and Management/System Admin
-* Lan Gao: Oracle Database Manager
-* Scott Troyan: REDCap Database Manager
-* Nina Laney: Penn/CHOP IRB Liaison
-* Sage Rush-Goebel:  Clinical Data Liaison
-* Lauren White: Neurodevelopment Data Liaison
-* Andrew Zitelli: System Admin
-
 ## Where To Get Help
 
 [Our page for frequently asked questions and most requested information.](https://github.com/upenn/BIT/wiki/Where-To-Get-Help)
