@@ -20,7 +20,7 @@ Only projects on redcap.med.upenn.edu may use notifications.
 ## Contact Forms
 
 ### Contact Form: Adaptive-V [IRB 834552] (28300)
-* Primary User: kkenn
+* Primary User: [offline]
 
 ### Contact Form: Roalf Lab [IRB 842909] (28563)
 * Primary User: TBD
@@ -32,7 +32,7 @@ Only projects on redcap.med.upenn.edu may use notifications.
 
 ### CNB Training Platform I (27891)
 
-* Primary User: derricol
+* Primary User: [tbd]
 
 ### CAINS Training Request (29409)
 
