@@ -126,8 +126,8 @@ The above applies exclusively to the BBL REDCap server, axis.med.upenn.edu.
 
 ### Retired servers
 
-* banshee.uphs.upenn.edu was a BBL REDCap collection server, it was retired and data was archived to psycha1
-* selkie.uphs.upenn.edu was a BBL REDCap data repository server, it was retired and data was archived to psycha1
+* banshee.uphs.upenn.edu was a BBL REDCap collection server, it was retired and data was archived to bblrepo1
+* selkie.uphs.upenn.edu was a BBL REDCap data repository server, it was retired and data was archived to bblrepo1
 
 ## Further Reading
 
