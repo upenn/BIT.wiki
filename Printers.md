@@ -47,7 +47,7 @@ HP Multi-Function Scanner (HP Color LaserJet MFP M283fdw)
 
 ## Scanning
 
-To scan to Secure Share from the 10 Gates Ricoh MP 4055 Copier:
+To scan to Secure Share from the 10 Gates Ricoh MP 4055 Copier or Pod B HP Scanner:
 
 1. Click "Scanner" on the copier.
 2. Choose "Scan to Email" at the top left.
