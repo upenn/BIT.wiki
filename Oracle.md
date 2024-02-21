@@ -68,9 +68,6 @@ Backup for Bbldm-prd-db
 
 Servers are backed up nightly using an industry-standard backup product (currently Commvault). The backup servers and storage are in the Pennovations datacenter on campus, offsite from all the production servers. Nightly backups are kept for at least two weeks, and longer if resources allow. Monthly backups are kept for a year, and yearly backups are kept for 5 years. Other retention policies are also in place for departments that request them.
 
-## Contact Persons
-* Primary Administrator : Lan Gao [mailto:gaol@pennmedicine.upenn.edu]
-* Backup Administrator: Kosha Ruparel [mailto:kruparel@pennmedicine.upenn.edu]
 
 ## Oracle Manual and Training
 
