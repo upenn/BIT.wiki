@@ -12,12 +12,12 @@ You must be on ethernet or the PennMedicine wifi network to access the printers.
 ## Gates Printers
 
 Ricoh Scanner Printer in Copy Room (Ricoh MP 4055)
-* Address: 170.212.109.156
+* Address: for IP address, look for this sign next to the printer, located at 10 Gates Room
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [Ricoh](http://www.ricoh-usa.com/downloads/popup/popup_manuals_drivers_download.aspx?path=http%3a%2f%2fsupport.ricoh.com%2fbb%2fhtml%2fdr_ut_e%2frc2%2fmodel%2fmp6001%2fmp6001en.htm)
 
 Brother Color Printer in Kitchen (Brother HL-L8260CDW series)
-* Address 10.179.214.62
+* Address for IP address, look for this sign next to the printer, located at 10 Gates Room
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [Brother](https://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=hll8260cdw_us_eu_as)
 
@@ -29,19 +29,19 @@ HP LaserJet in Kitchen (HP LaserJet 4700)
 ### Richards Pod A
 
 Xerox Multi-Function Printer & Scanner (Xerox C235 Color MFP)
-* Address: 10.150.12.183
+* Address: for IP address, look for this sign next to the printer, located in the back of Pod A
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [Xerox](https://www.support.xerox.com/en-us/product/xerox-c235-multifunction-printer/downloads)
 
 ### Richards Pod B
 
 HP LaserJet (HP LJ Pro M402n)
-* Address: 10.150.12.52
+* Address: for IP address, look for this sign next to the printer, located in the back of Pod B
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [HP](https://support.hp.com/us-en/drivers/selfservice/hp-laserjet-pro-m402-m403-n-dn-series/7458627/model/7458628)
 
 HP Multi-Function Scanner (HP Color LaserJet MFP M283fdw)
-* Address: 10.150.13.182
+* Address: for IP address, look for this sign next to the printer, located in the back of Pod B
 * Options: Duplex Printing Unit (yes)
 * May need to download the driver from [HP](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-pro-m282-m285-multifunction-printer-series/29448786/model/29448718)
 
