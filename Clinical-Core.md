@@ -42,7 +42,7 @@ The clinical assessments we use in our section examine psychiatric symptoms such
 
 * **NSI-PR (Negative Symptoms Inventory-Psychosis Risk):** The NSI-PR was designed to assess negative symptoms in a Prodromal/Clinical High Risk for Psychosis population. It includes 5 domains: avolition, asociality, anhedonia, blunted affect, and alogia. 
 
-* **Self-report scales:** Our section also utilizes a number of different self-report scales to assess psychopathology symptoms, environmental risk factors, substance use, among other areas of interest. We have a common battery of self-report scales, which is a fixed order battery that was implemented in many projects around 2018 onwards. We are also working on developing a new LiBI battery of recommended self-report measures. A complete list of self-report scales that are currently in use can be found here on Oracle: https://bbldm.pmacs.upenn.edu/bblmain/redcapscale/protocolscale_retrieve.jsp
+* **Self-report scales:** Our section also utilizes a number of different self-report scales to assess psychopathology symptoms, environmental risk factors, substance use, among other areas of interest. We have a common battery of self-report scales, which is a fixed order battery that was implemented in many projects around 2018 onwards. We are also working on developing a new LiBI battery of recommended self-report measures.
 
 ## Clinical training
 The Clinical Core conducts comprehensive training programs to ensure high reliability, validity, and standardization across raters (also referred to as assessors or interviewers). Training is tailored to the specific clinical assessment; however, it generally follows the below procedure:
