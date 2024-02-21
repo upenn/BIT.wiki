@@ -1,13 +1,11 @@
 Oracle is our clinical database. Oracle is hosted on PMACS, supports our Clinical team for integrating participant enrollment information, contact information, medications, and all tracking related to an IRB protocol study.
 
 ## Access Oracle Database
-* https://bbldm.pmacs.upenn.edu
     ** This is the production server hosted by PMACS
     ** This server is protected and cannot be assessed without being on specific network
         *** On campus: Connect to the Penn Medicine network 
         *** Off campus/remote: Connect to UPHS VPN using the F5/BIG-IP VPN Client
 
-* https://bbldm-dev-web.pmacs.upenn.edu/bblmain/Clinics
     ** This is the testing server hosted by PMACS
     ** Only designated users on the testing team are able to access this server
     ** This server also requires specific PMACS network
