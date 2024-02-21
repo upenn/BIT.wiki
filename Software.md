@@ -16,8 +16,6 @@ Post in #it_issues on Slack to request a Day Smart account if needed.
 
 ### Presentation
 
-https://upenn.box.com/shared/static/7e4l6oy1j01wltw1k52a4ydxnl1n1nel.xlsx
-
 ### Matlab
 
 ### SPSS
