@@ -22,7 +22,7 @@ The clinical assessments we use in our section examine psychiatric symptoms such
 
 * **GOASSESS:** The GOASSESS is a highly structured comprehensive screener for many domains of psychopathology ranging from depression, mania, anxiety disorders, eating disorders, externalizing disorders such as ODD and Conduct and so on. Similar to the CAPA, the GOASSESS has been validated for ages 8 and up. When the GOASSESS is used with ages 8-10, only a collateral informant (i.e., parent or legal guardian) completes the interview, for ages 11-17 both the proband (i.e., the research participant) and collateral complete it, and for 18 and older typically only the proband completes the GOASSESS. There are current efforts underway in assessing the validity of using the GOASSESS with a younger population. 
 
-* **CAINS (Clinical Assessment Interview for Negative Symptoms):** The CAINS includes items assessing motivation, pleasure and emotional expression. We have an online training program that can be accessed here: https://redcap.med.upenn.edu/surveys/?s=7NPY4M34MCPHNJF7
+* **CAINS (Clinical Assessment Interview for Negative Symptoms):** The CAINS includes items assessing motivation, pleasure and emotional expression.
 
 * **PANSS (Positive and Negative Syndrome Scale):** The PANSS is widely used in clinical trials of schizophrenia and other disorders and is considered the "gold standard" for assessment of antipsychotic treatment efficacy. It measures positive and negative symptoms of psychosis, and other general areas such as mood, motor, and anxiety symptoms.
 
@@ -67,7 +67,7 @@ For diagnostic assessments such as CAPA or SCID there are two forms of "case" re
 * **Case Conference**: Case Conference is where we come to a consensus on ratings and diagnoses for pts that are meeting for psychotic disorders or are meeting Prodromal/Clinical High Risk criteria. Psychologists, psychiatrists, raters/assessors, and students meet every week to review such cases. 
 * **Low Risk Review (LRR; i.e., "Faculty Review")**: LRR is conducted by assigned faculty with the help of the CRM or the protocol rater. Participants who do not meet CHR criteria or for a psychotic disorder are reviewed via LRR. For internal diagnostic interviews (e.g., CAPA, SCID), faculty should follow the below steps to complete the LRR process. For multi-site studies the review process is handled separately and per project. 
 
-1. Log onto the Neurospych REDCap Server: https://axis.med.upenn.edu/
+1. Log onto the Neurospych REDCap Server (axis)
 2. Click on "My Projects" towards the upper left-hand side
 3. Go to "Common Interview Scales #collection" project
 4. On the left-hand side, you will see "Reports" under the "Data Collection" and "Applications" tabs. Under the "Reports" tab, click on your respective protocol's LRR project e.g., Low Risk Review Report (Raquel), Low Risk Review Report (Monica), etc
