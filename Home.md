@@ -73,7 +73,3 @@ Saturn is our file server.
 ## Clinical Core
 
 [[Clinical Core]]
-
-## Recruitment Core
-
-[[Recruitment Core]]
