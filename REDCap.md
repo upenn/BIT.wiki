@@ -109,7 +109,7 @@ REDCap accounts for external servers must be requested by following their proced
 
 REDCap accounts on axis.med.upenn.edu are automatically suspended after 90 days of inactivity. If your account is suspended you must request reactivation on #it_issues.
 
-REDCap accounts on axis.med.upenn.edu are deleted when a user leaves the section and no longer have access to any projects on our server. For other servers (redcap.med, redcap.chop) you will need to manually remove access if you manage the project – e.g. if a person takes another position in the school their PMACS account will still be active and they will still be able to access your data if you do not remove them from the project.
+REDCap accounts on axis.med.upenn.edu are deleted when a user leaves the section and no longer have access to any projects on our server. For other servers (redcap.med, redcap.chop) you will need to manually remove access to each project if you manage the project – e.g. if a person takes another position in the school their PMACS account will still be active and they will still be able to access your data if you do not remove them from the project.
 
 ## [[REDCap Two-Factor Authentication]]
 
