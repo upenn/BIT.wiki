@@ -18,6 +18,9 @@ When the dates change because of amendment or continuing review you will need to
 
 If your consent does not need continuing review the expiration date is the end of the protocol.
 
+The value for consents not needing continuing review should be entered as follows:
+`NA, NA - Does not need continuing review`
+
 ### Emailing the Completed Consent
 
 The REDCap eConsent framework gives the option of emailing the PDF of the completed consent to the subject.
