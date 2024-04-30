@@ -42,6 +42,15 @@ By default and lab decision, this is disabled. If a subject requests a copy of t
 * Changes are approved and tested
 * New REDCap project goes live and the old project will be archived (if applicable)
 
+## Testing an Electronic Consent
+
+It is important to fully test the consent forms before administering to the a research participant.
+
+* Create a test record for each consent form and/or age group if using age-based branching logic (consent, assent, etc.)
+* Enter all admin/activities variables (the majority of issues with the consent forms are caused by missing admin variables)
+* Complete the consent as a survey – same way the participant would
+* Ensure you are able to download the completed PDF for archiving
+
 ## Synchronizing Electronic and Submitted Documents
 
 It's important to track changes in the consent document so those changes are reflected in the electronic consent.
