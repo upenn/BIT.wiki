@@ -2,8 +2,8 @@ The following laptops are up to date and can be re-deployed for new CRC hires if
 
 | Model | Year | RAM (GB) | Chip | Serial Number | AppleCare+ | Purchased By | Previous User|
 |-------|------|----------|------|---------------|------------|--------------|--------------|
-|MacBook Air (gold)|2019|8|i5|FVFC1AJMLYWL|no|Christian|Steven L.|
 |MacBook Pro|2019|16|i7|C02ZK7W1MD6M|no|Raquel|Emily|
+|MacBook Air (gold)|2020|8|i5|FVFC1AJMLYWL|no|Christian|Steven L.|
 |MacBook Air|2020|8|i5|C02D81NAM6KG|no|Ted|Lia|
 |MacBook Air|2020|8|i5|FVFD16HWM6KG|no|Dan|Paige|
 |MacBook Pro|2020|16|i7|C02DL319MD6R|no|Ted|Jake|
