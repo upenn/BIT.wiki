@@ -4,8 +4,12 @@ The following laptops are up to date and can be re-deployed for new CRC hires if
 |-------|------|----------|------|---------------|------------|--------------|--------------|
 |MacBook Air (gold)|2020|8|i5|FVFC1AJMLYWL|no|Christian|Steven L.|
 |MacBook Air|2020|8|i5|C02D81NAM6KG|no|Ted|Lia|
-|MacBook Air|2020|8|i5|FVFD16HWM6KG|no|Dan|Paige|
-|MacBook Air|2021|16|i5|C02FJ0MJML7J|no|David|Maggie|
+|MacBook Air|2020|16|i7|FVFDC1QFM6KK|no|Ted|Kahini - 2020|
+
+
+<!-- |MacBook Air|2020|8|i5|FVFD16HWM6KG|no|Dan|Paige| Eli (Dan's new person) -->
+
+<!-- |MacBook Air|2021|16|i5|C02FJ0MJML7J|no|David|Maggie| will go to the new Nick ?? -->
 
 <!-- |MacBook Pro|2022|8|M1|C02H45N3Q05F|Feb 15, 2025|Ted|Hamsi| Sheila's new CRC -->
 
