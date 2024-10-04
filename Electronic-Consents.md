@@ -4,6 +4,14 @@ If you are launching a new protocol and have the IRB approved consent documents,
 
 Attach the consent documents and include the approval and expiration dates in the post.
 
+## Design Notes
+
+* The headers (the tables with the study information) on the forms are standardized per IRB requirements so should not be modified.
+* The default REDCap formatting needs to be left in place. E.g. the fonts and sizes should not be changed. Changing the formatting can lead to unexpected results on the participant's device.
+* You do not want to copy and paste directly from the PDF or Word document. It can introduce formatting issues that break the survey or consent PDF. Paste into a plain text document in TextEdit (Format -> Make Plain Text) or a text editor of your choice. Then copy the plain text and paste into the REDCap editor and format as needed using the formatting interface in REDCap.
+* Related to the above, rebuild numbered or bulleted lists using the REDCap text editor to prevent formatting issues in the survey/consent PDF.
+* Underlines have a different semantic meaning electronically so should not used for emphasis. Bold or italicize the text as appropriate.
+
 ### Activities and Options
 
 The Activities instrument tracks and controls which procedures were consented.
