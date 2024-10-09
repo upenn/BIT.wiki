@@ -62,7 +62,7 @@ Saturn is our file server.
 
     Instructions for accessing/ordering analysis software.
 
-* AppointmentPlus
+* Day Smart (Previously AppointmentPlus)
 
     Scheduling platform used for clinical scheduling of participants.
 
