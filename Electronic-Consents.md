@@ -58,6 +58,7 @@ It is important to fully test the consent forms before administering to the a re
 * Enter all admin/activities variables (the majority of issues with the consent forms are caused by missing admin variables)
 * Complete the consent as a survey – same way the participant would
 * Ensure you are able to download the completed PDF for archiving
+* Verify the completed PDF matches the approved consent
 
 ## Synchronizing Electronic and Submitted Documents
 
