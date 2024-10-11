@@ -13,3 +13,7 @@ Projects that are new will
 ## Organizational Tags
 
 Most projects will have at least one hashtag after their name. Consents are marked with "#consents", collection projects "#collection", tracking projects with "#tracker", etc. These are used to categorize and track the projects – you may only see a few projects when you log in but the section has dozens of active projects (and hundreds total) so these help sort through everything.
+
+### The #devel Tag
+
+Any project still being developed will have a #devel tag. Any project with a #devel cannot be used to collect data (or consent a participant in the case of the consents) – they have not been tested or approved for use.
