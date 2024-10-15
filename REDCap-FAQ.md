@@ -17,3 +17,7 @@ Most projects will have at least one hashtag after their name. Consents are mark
 ### The #devel Tag
 
 Any project still being developed will have a #devel tag. Any project with a #devel cannot be used to collect data (or consent a participant in the case of the consents) – they have not been tested or approved for use.
+
+## Matrix Fields
+
+There is a time and a place for matrix fields and it is almost never for any form that is participant/patient facing. The layout and labels can get lost because there is little control over the spacing and appearance. To control the layout use embedded fields and tables.
