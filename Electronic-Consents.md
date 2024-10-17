@@ -1,8 +1,9 @@
 ## Designing Your Electronic Consent in REDCap
 
-If you are launching a new protocol and have the IRB approved consent documents, post in #electronic-consents that you need a new electronic consent.
+If you are launching a new protocol and have the IRB approved consent documents:
 
-Attach the consent documents and include the approval and expiration dates in the post.
+1. Post in #electronic-consents that you need a new electronic consent and attach the consent documents. Include the approval and expiration (if applicable) dates in the post.
+2. Attend BIT Office Hours to discuss the consent.
 
 ### Activities and Options
 
