@@ -57,7 +57,11 @@ The Psychiatry department and our lab/section was asked to start the onboarding 
 * Servers, Network associated to PMACS require using the PMACS login
 * If you forgot your PMACS credentials, use https://reset.pmacs.upenn.edu/ to reset password
 
-A PMACS account is typically requested by Kosha Ruparel at the time of the onboarding process
+A PMACS account is typically requested by Kosha Ruparel or Andrew Zitelli at the time of the onboarding process.
+
+Additionally, you will be given access to the PMACS VPN upon the creation of your PMACS account. The VPN software (called Ivanti Secure Access) is loaded on to your Penn laptop by default - if you need to re-install or install to a different device, please use the following link and follow the instructions after signing in: https://remote.pmacs.upenn.edu/
+
+After installation, open the Ivanti Secure Access application. When you open Ivanti, you may need to add a VPN profile. Press the “+” button and add [remote.pmacs.upenn.edu](http://remote.pmacs.upenn.edu/) as the server name - you can call the profile whatever you want, “PMACS”, “VPN”, “PMACS VPN”. Press "Connect to log in.
 
 ## Penn Medicine/UPHS Network/VPN Access
 
