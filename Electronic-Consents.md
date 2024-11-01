@@ -60,6 +60,7 @@ It is important to fully test the consent forms before administering to the a re
 * Complete the consent as a survey – same way the participant would
 * Ensure you are able to download the completed PDF for archiving
 * Verify the completed PDF matches the approved consent
+* Post the test records in the channel
 
 ## Synchronizing Electronic and Submitted Documents
 
