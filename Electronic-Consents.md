@@ -2,8 +2,11 @@
 
 If you are launching a new protocol and have the IRB approved consent documents:
 
-1. Post in #electronic-consents that you need a new electronic consent and attach the consent documents. Include the approval and expiration (if applicable) dates in the post.
-2. Attend BIT Office Hours to discuss the consent.
+1. Post in #electronic-consents that you need a new electronic consent and attach the consent documents. Include the approval and expiration (if applicable) dates in the post
+2. Attend BIT Office Hours to discuss the consent
+3. We will prepare an electronic consent template and give you design access
+4. When your changes are ready for review, submit the changes and post in the channel
+5. When the changes are live in the project test each form and post records to the test record(s) in the channel
 
 ### Activities and Options
 
@@ -48,8 +51,7 @@ By default and lab decision, this is disabled. If a subject requests a copy of t
 * Post when IRB approves/you have submitted the changes
     * Make sure approval and expiration dates are updated and correct
         * For projects WITHOUT the approval date in the title leave the existing approval date(s), add the new one, and update the default value
-* Changes are approved and tested
-* New REDCap project goes live and the old project will be archived (if applicable)
+* When the changes are live in the project test each form and post records to the test record(s) in the channel
 
 ## Testing an Electronic Consent
 
