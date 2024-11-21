@@ -83,3 +83,9 @@ We are developing an integration Oracle for consent tracking. When that is deplo
 ## Administering Electronic Consents
 
 * Please follow steps outlined in the Virtual Research Reference Manual found on Saturn under Clinical Core SOPs.
+
+## PI Approval
+
+Consents (including new versions of an existing consent) require signed approval by the PI before use.
+
+PIs can designate someone to approve consents on their behalf (but cannot be the same person designing the consent in REDCap).
