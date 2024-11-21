@@ -4,7 +4,7 @@ If you are launching a new protocol and have the IRB approved consent documents:
 
 1. Post in #electronic-consents that you need a new electronic consent and attach the consent documents. Include the approval and expiration (if applicable) dates in the post
 2. Attend BIT Office Hours to discuss the consent
-3. We will prepare an electronic consent template and give you design access
+3. We will prepare the electronic consent template and give you design access
 4. When your changes are ready for review, submit the changes and post in the channel
 5. When the changes are live in the project test each form and post records to the test record(s) in the channel
 
@@ -74,15 +74,11 @@ It's equally important that the only tracked changes in the consent document are
 * Make sure the consent document matches the electronic version
 * Make content changes with tracking
 
-## Integration with Oracle
-
-We are developing an integration Oracle for consent tracking. When that is deployed the consent projects will need to be updated.
-* Projects with the approval date in the project name will need to be updated for Oracle integration.
-* Consent projects without the approval date in the project name are ready for Oracle integration.
 
 ## Administering Electronic Consents
 
 * Please follow steps outlined in the Virtual Research Reference Manual found on Saturn under Clinical Core SOPs.
+
 
 ## PI Approval
 
