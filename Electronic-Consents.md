@@ -26,6 +26,12 @@ The value for consents not needing continuing review should be entered as follow
 
 `NA, NA - Does not need continuing review`
 
+For REDCap to pipe the dates from the admin instrument you need the following text in your header:
+`Consent Approval Dates: [consent_approve_date] - [consent_expire_date]`
+
+If you consent does not have an expiration date the expiration date should be removed:
+`Consent Approval Dates: [consent_approve_date]`
+
 ### Emailing the Completed Consent
 
 The REDCap eConsent framework gives the option of emailing the PDF of the completed consent to the subject.
