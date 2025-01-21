@@ -20,8 +20,6 @@ The date of approval and expiration are entered on the Admin instrument and will
 
 When the dates change because of amendment or continuing review you will need to update the dates.
 
-If your consent does not need continuing review the expiration date is the end of the protocol.
-
 The value for consents not needing continuing review should be entered as follows:
 
 `NA, NA - Does not need continuing review`
