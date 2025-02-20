@@ -76,7 +76,8 @@ There are three steps to getting UPHS/VPN network access.
      * During the administrative onboarding process with Stace, your UPHS account request is placed in the HUP system by Stace. This could take a week and you should get an email from UPHS confirming username and password. 
      * UPHS maintains an exception list with all labs for their users and systems they are accessing. As a second step, the system administrator contact UPHS security to add you to the exception list providing servers you will need access and the operating system (mac/windows) you are using. 
      * Download the UPHS VPN application: https://www.uphs.upenn.edu/network/index_vpn.html (Direct Link to zip file: http://www.uphs.upenn.edu/network/files/BIGIPMacEdgeClient2023.zip)
-          * Authenticate using UPHS username and password. It will also do a DUO-Mobile Push as a second layer security authentication. Click here for instructions on adding Penn Medicine profile to your DUO app: https://www.uphs.upenn.edu/network/docs/Duo_iOS.pdf
+     * Use vpn.uphs.upenn.edu as the server address.
+     * Authenticate using UPHS username and password. It will also do a DUO-Mobile Push as a second layer security authentication. Click here for instructions on adding Penn Medicine profile to your DUO app: https://www.uphs.upenn.edu/network/docs/Duo_iOS.pdf
 
 
 ## Neuropsych Systems Access
