@@ -71,9 +71,7 @@ Some of the BBL servers and systems that users routinely access for security rea
 
 If working remotely you will need UPHS VPN to access Saturn, CUBIC, CFN/Chead, Psycha1, Oracle/bbldm
 
-* Access
-
-There are three steps to getting UPHS/VPN network access.
+* There are three steps to getting UPHS/VPN network access.
 
      * During the administrative onboarding process with Stace, your UPHS account request is placed in the HUP system by Stace. This could take a week and you should get an email from UPHS confirming username and password. 
      * UPHS maintains an exception list with all labs for their users and systems they are accessing. As a second step, the system administrator contact UPHS security to add you to the exception list providing servers you will need access and the operating system (mac/windows) you are using. 
