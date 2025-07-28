@@ -1,41 +1,21 @@
 ## Process
 
-1. Subject fills out MRI Data Request Survey (project manager alerted)
-2. CRC finds scan, enters date/PI
-3. MRI Release Submission Survey sent to subject with release PDF
-4. Subject uploads release PDF to survey (project manager alerted)
-5. CRC prepares MRI data/enters URL/etc
-6. CRC sends MRI Data Dispatch Survey with data URL
-7. Subject downloads data/confirms download (project manager alerted)
+1. CRC fills out the MRI Data Request instrument with subject information.
+2. CRC uploads MRI data to the MRI Data Request Downloads folder on Box (see details below).
+3. CRC populates the MRI Data Fufillment instrument with the requested MRI data.
+4. CRC verifies the uploaded data and link are correct and marks the "Request Data Ready/Verfied" as "yes" and the instrument as complete.
+5. Once the above step is complete REDCap sends out a notification with the link to the form to download the data. CRC is CC'd.
+6. If subject acknowledges the terms they are presented with the download link.
+7. Ig subject does not acknowledge the terms the survery terminates.
 
-## MRI Data Request Survey
+## Uploading the MRI Data to Box
 
-https://redcap.med.upenn.edu/surveys/?s=RNTDPRYXTHWC9ETN
+1. Compress the MRI data files into a ZIP file labled with the subject ID.
+2. Upload the ZIP file to the  folder:
+<img width="937" height="392" alt="Screenshot 2025-07-28 at 08 55 58" src="https://github.com/user-attachments/assets/ad48fa7f-2f8e-4be2-a53f-3d5fba5ecb66" />
+3. Share the link with the following settings under "Share Link": People with the link can view and download.
 
-### Invitation text
+<img width="499" height="418" alt="Screenshot 2025-07-28 at 08 59 51" src="https://github.com/user-attachments/assets/fc7a4f6c-dd04-40e5-a2ec-b64b77042d34" />
 
-```
-[release_date]
-
-Dear [request_name_first] [request_name_last],
-
-You have requested a copy of your MRI scans from the research study you participated in on [scan_date]. By filling out the attached form, you are agreeing to receive a copy of your MRI images.
-
-Please remember that in the consent form you signed it states:
-
-This MRI is not a clinical scan. The MRI performed under this protocol is not for  medical purposes, and the images are not planned to be interpreted by a physician.
-
-We are providing you with raw images for your personal use only. We are unable to provide additional information about the scans or support viewing the scans.
-
-Sincerely,
-[pi_name]
-
-Please download and fill out this form:
-https://upenn.box.com/s/8sidp19qteiz4wm42losdw000j3tzuqs
-
-When the form is completed please submit at this link:
-[survey-link]
-
-If the link above does not work, try copying the link below into your web browser:
-[survey-url]
-```
+4. In the "Link Settings" section, set the link to expire in 30 days.
+<img width="509" height="726" alt="Screenshot 2025-07-28 at 10 53 29" src="https://github.com/user-attachments/assets/c451fa15-6c25-450f-86f4-65b329716f6a" />
