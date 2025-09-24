@@ -103,7 +103,7 @@ All new users must complete the "REDCap: Best Practices for Maintaining HIPAA Co
 
 The course can be loaded in [Workday Learning](https://www.myworkday.com/upenn/learning) by selecting "Browse Learning Content" and entering the course name.
 
-To retrieve the completion certificates in Workday go to [https://www.myworkday.com/upenn/learning](https://www.myworkday.com/upenn/learning) and select "Print Your Learning Certificates" from the left-hand menu. Enter the course name and Workday will generate the PDF for you to download.
+To retrieve the completion certificates in Workday go to [https://www.myworkday.com/upenn/learning](https://www.myworkday.com/upenn/learning) and select "Print Your Learning Certificates" from the left-hand menu. Enter the course name and Workday will generate the PDF for you to download. [More detail can be found here if needed.](https://www.workday.upenn.edu/docs/default-source/tip-sheets/self-service-generate-and-print-workday-learning-certificate-of-completion.pdf?sfvrsn=cd749756_6)
 
 REDCap accounts for external servers must be requested by following their procedure for new accounts.
 
