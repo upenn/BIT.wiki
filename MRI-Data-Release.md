@@ -19,3 +19,6 @@
 
 4. In the "Link Settings" section, set the link to expire in 30 days.
 <img width="509" height="726" alt="Screenshot 2025-07-28 at 10 53 29" src="https://github.com/user-attachments/assets/c451fa15-6c25-450f-86f4-65b329716f6a" />
+
+5. Select "Require password" and enter the subject's birth year. They will be required to confirm that before downloading.
+<img width="481" height="501" alt="Screenshot 2025-10-02 at 08 38 23" src="https://github.com/user-attachments/assets/75259468-9fba-4054-a793-ffefd46ac388" />
