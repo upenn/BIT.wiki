@@ -38,7 +38,7 @@ You do not need to be connected to any network for the code once it is loaded in
 
 The code is time-limited and resets every 30 seconds.
 
-If you used iCloud Keychain on your Mac you can use that to generate the code.
+If you use iCloud Keychain on your Mac you can use that to generate the code.
 
 <img width="450" alt="REDCap_2FA_iCloud_keychain_add" src="https://user-images.githubusercontent.com/51673125/212350494-1cfe6dfa-87d4-48ef-ab98-65f83f9c1c5b.png">
 
