@@ -17,3 +17,6 @@ Minor subjects (6 years to 17 years old)
 No collection is required for participants aged 5 and below.
 
 The Neuropsych scale name is indicated after each scale.
+
+The DSM-5 Cross-Cutting assessment requires permission from the APA to use. Details can be found on [NDA's CDE page](https://nda.nih.gov/nda/nimh-common-data-elements).
+
