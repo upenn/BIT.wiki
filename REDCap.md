@@ -117,7 +117,7 @@ For security, we require two-factor authentication (2FA) to access our REDCap se
 
 ## REDCap Servers
 
-The above applies exclusively to the BBL REDCap server, axis.med.upenn.edu.
+The above applies exclusively to the Neuropsych REDCap server, axis.med.upenn.edu.
 
 ### BIT server
 
@@ -130,8 +130,8 @@ The above applies exclusively to the BBL REDCap server, axis.med.upenn.edu.
 
 ### Retired servers
 
-* banshee.uphs.upenn.edu was a BBL REDCap collection server, it was retired and data was archived to bblrepo1
-* selkie.uphs.upenn.edu was a BBL REDCap data repository server, it was retired and data was archived to bblrepo1
+* banshee.uphs.upenn.edu was a BBL/Neuropsych REDCap collection server, it was retired and data was archived to bblrepo1
+* selkie.uphs.upenn.edu was a BBL/Neuropsych REDCap data repository server, it was retired and data was archived to bblrepo1
 
 ## Further Reading
 
