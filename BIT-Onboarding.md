@@ -2,7 +2,7 @@ The BIT onboarding process takes 2-3 weeks where new personnel are familiarized 
 
 ## First 2-3 Weeks
 
-* Administrative onboarding process with Stace
+* Section onboarding process (must be completed before BIT onboarding can start)
 * Stace submits your HIPAA/CITI certifications to the BIT team
 * The BIT team will confirm approval for access with your supervisor
 * Your Slack account will be created and the BIT team will create an onboarding channel for you
